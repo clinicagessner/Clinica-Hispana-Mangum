@@ -6,65 +6,50 @@ poner `✅ PEDIDA dd/mm/aaaa` en su encabezado. Límite: 10 peticiones al día p
 Propiedad: `https://www.clinicahispanamangum.com/`, cuenta **clinicahispanamangum@gmail.com**.
 
 <!-- tandas:auto -->
-**Estado (actualizado 2026-11-29; URL Inspection API, datos ANTIGUOS del 2026-11-23: antiguos (2026-11-23): --sin-fetch):** 83 de 106 URLs del sitemap indexadas · 23 sin indexar (14 rastreada sin indexar · 5 descubierta sin indexar · 2 desconocida · 2 sin datos).
+**Estado (actualizado 2026-11-30; URL Inspection API, datos de hoy 2026-11-30):** 90 de 106 URLs del sitemap indexadas · 16 sin indexar (9 rastreada sin indexar · 4 desconocida · 3 descubierta sin indexar).
 
-**Orden** (`playbook/toolkit/indexacion-tandas.py`): primero las 5 páginas cambiadas en git después del último rastreo de Google y no pedidas desde el cambio; después las 14 no indexadas no pedidas en los últimos 14 días.
+**Orden** (`playbook/toolkit/indexacion-tandas.py`): primero las 4 páginas cambiadas en git después del último rastreo de Google y no pedidas desde el cambio; después las 11 no indexadas no pedidas en los últimos 14 días.
 Español antes que inglés y, a igualdad, más impresiones primero. Las indexadas sin cambios no entran; las tandas fijas (`📨 ENVIADA`, "cambios del …") van primero tal cual y las `✅ PEDIDA` pasan al historial.
-2 no indexadas pedidas hace menos de 14 días quedan fuera hasta que se cumpla el plazo (la primera vuelve el 2026-12-10).
+3 no indexadas pedidas hace menos de 14 días quedan fuera hasta que se cumpla el plazo (la primera vuelve el 2026-12-12).
 <!-- /tandas:auto -->
 
-## Tanda 68 — cambios del 2026-11-26 (limpieza §9)
+## Tanda 69 — cambios del 2026-11-26 (limpieza §9)
 
+- [ ] https://www.clinicahispanamangum.com/blog/atencion-medica-sin-seguro-houston  — cambiada 2026-11-26
+
+## Tanda 75 — cambios del 2026-11-30 (exámenes de sangre: título y meta; con las de la tanda 68 y 2 de la 69)  📨 ENVIADA 30/11/2026
+
+- [ ] https://www.clinicahispanamangum.com/services/examenes-sangre  — cambiada 2026-11-30
+- [ ] https://www.clinicahispanamangum.com/en/services/examenes-sangre  — cambiada 2026-11-30
 - [ ] https://www.clinicahispanamangum.com/services/electrocardiograma  — cambiada 2026-11-26
 - [ ] https://www.clinicahispanamangum.com/en/services/electrocardiograma  — cambiada 2026-11-26
 - [ ] https://www.clinicahispanamangum.com/promociones  — cambiada 2026-11-26
 - [ ] https://www.clinicahispanamangum.com/en/promociones  — cambiada 2026-11-26
 - [ ] https://www.clinicahispanamangum.com/blog/medicos-autorizados-uscis-houston-civil-surgeon  — cambiada 2026-11-26
 - [ ] https://www.clinicahispanamangum.com/en/blog/medicos-autorizados-uscis-houston-civil-surgeon  — cambiada 2026-11-26
-
-## Tanda 69 — cambios del 2026-11-26 (limpieza §9)
-
 - [ ] https://www.clinicahispanamangum.com/blog/salud-hombre-houston-chequeos-preventivos  — cambiada 2026-11-26
 - [ ] https://www.clinicahispanamangum.com/en/blog/salud-hombre-houston-chequeos-preventivos  — cambiada 2026-11-26
-- [ ] https://www.clinicahispanamangum.com/blog/atencion-medica-sin-seguro-houston  — cambiada 2026-11-26
 
-## Tanda 72 — cambios del 2026-11-27 (aviso I-693 pausado)  📨 ENVIADA 28/11/2026  ✅ PEDIDA 29/11/2026
+## Tanda 76
 
-- [x] https://www.clinicahispanamangum.com/services/examenes-inmigracion  — cambiada 2026-11-27
-- [x] https://www.clinicahispanamangum.com/en/services/examenes-inmigracion  — cambiada 2026-11-27
-- [x] https://www.clinicahispanamangum.com/blog/guia-examen-medico-inmigracion-i693-houston  — cambiada 2026-11-27
-- [x] https://www.clinicahispanamangum.com/en/blog/guia-examen-medico-inmigracion-i693-houston  — cambiada 2026-11-27
-- [x] https://www.clinicahispanamangum.com/  — cambiada 2026-11-27
-- [x] https://www.clinicahispanamangum.com/en  — cambiada 2026-11-27
-- [x] https://www.clinicahispanamangum.com/services/examen-dot  — cambiada 2026-11-26
-- [x] https://www.clinicahispanamangum.com/en/services/examen-dot  — cambiada 2026-11-26
-- [x] https://www.clinicahispanamangum.com/services/tiroides  — cambiada 2026-11-26
-- [x] https://www.clinicahispanamangum.com/en/services/tiroides  — cambiada 2026-11-26
+- [ ] https://www.clinicahispanamangum.com/en/blog/atencion-medica-sin-seguro-houston  — cambiada 2026-09-17 · rastreada 2026-09-15 · indexada · 5 impr.
+- [ ] https://www.clinicahispanamangum.com/en/services/examen-fisico-escolar  — cambiada 2026-09-17 · rastreada 2026-08-01 · indexada · 2 impr.
+- [ ] https://www.clinicahispanamangum.com/en/services/prueba-strep  — cambiada 2026-09-17 · rastreada 2026-06-19 · rastreada sin indexar · 0 impr.
+- [ ] https://www.clinicahispanamangum.com/en/services/vacunas  — cambiada 2026-09-17 · rastreada 2026-06-19 · rastreada sin indexar · 0 impr.
+- [ ] https://www.clinicahispanamangum.com/services/farmacia  — cambiada 2026-11-12 · rastreada 2026-07-02 · rastreada sin indexar · pedida 2026-11-15 · 3 impr.
+- [ ] https://www.clinicahispanamangum.com/services/anticonceptivos  — cambiada 2026-10-23 · descubierta sin indexar · pedida 2026-10-25 · 0 impr.
+- [ ] https://www.clinicahispanamangum.com/services/vacunas  — cambiada 2026-09-17 · desconocida · pedida 2026-09-25 · 0 impr.
+- [ ] https://www.clinicahispanamangum.com/en/services/farmacia  — cambiada 2026-11-12 · rastreada 2026-07-10 · rastreada sin indexar · pedida 2026-11-15 · 2 impr.
+- [ ] https://www.clinicahispanamangum.com/en/services/alergias  — cambiada 2026-11-12 · desconocida · pedida 2026-11-15 · 0 impr.
+- [ ] https://www.clinicahispanamangum.com/en/services/anticonceptivos  — cambiada 2026-10-23 · rastreada 2026-06-19 · rastreada sin indexar · pedida 2026-10-26 · 0 impr.
 
-## Tanda 73
+## Tanda 77
 
-- [ ] https://www.clinicahispanamangum.com/en/blog/atencion-medica-sin-seguro-houston  — cambiada 2026-09-17 · rastreada 2026-09-15 · indexada · 21 impr.
-- [ ] https://www.clinicahispanamangum.com/en/services/examen-fisico-escolar  — cambiada 2026-09-17 · rastreada 2026-08-01 · indexada · 11 impr.
-- [ ] https://www.clinicahispanamangum.com/en/services/vacunas  — cambiada 2026-09-17 · rastreada 2026-06-19 · rastreada sin indexar · 2 impr.
-- [ ] https://www.clinicahispanamangum.com/en/services/prueba-strep  — cambiada 2026-09-17 · rastreada 2026-06-19 · rastreada sin indexar · 1 impr.
-- [ ] https://www.clinicahispanamangum.com/en/services/enfermedades-respiratorias  — cambiada 2026-09-17 · rastreada 2026-07-10 · rastreada sin indexar · 0 impr.
-- [ ] https://www.clinicahispanamangum.com/services/farmacia  — cambiada 2026-11-12 · rastreada 2026-07-02 · rastreada sin indexar · pedida 2026-11-15 · 4 impr.
-- [ ] https://www.clinicahispanamangum.com/services/anticonceptivos  — cambiada 2026-10-23 · desconocida · pedida 2026-10-25 · 0 impr.
-- [ ] https://www.clinicahispanamangum.com/services/vacunas  — cambiada 2026-09-17 · descubierta sin indexar · pedida 2026-09-25 · 0 impr.
-- [ ] https://www.clinicahispanamangum.com/en/services/ginecologia  — cambiada 2026-11-13 · rastreada 2026-07-12 · rastreada sin indexar · pedida 2026-11-15 · 30 impr.
-- [ ] https://www.clinicahispanamangum.com/en/services/farmacia  — cambiada 2026-11-12 · rastreada 2026-07-10 · rastreada sin indexar · pedida 2026-11-15 · 8 impr.
-
-## Tanda 74
-
-- [ ] https://www.clinicahispanamangum.com/en/services/salud-hombre  — cambiada 2026-11-03 · rastreada 2026-06-19 · rastreada sin indexar · pedida 2026-11-04 · 8 impr.
-- [ ] https://www.clinicahispanamangum.com/en/services/extraccion-implantes  — cambiada 2026-09-17 · rastreada 2026-11-19 · rastreada sin indexar · 7 impr.
-- [ ] https://www.clinicahispanamangum.com/en/services/anticonceptivos  — cambiada 2026-10-23 · rastreada 2026-06-19 · rastreada sin indexar · pedida 2026-10-26 · 4 impr.
-- [ ] https://www.clinicahispanamangum.com/en/services/enfermedades-transmision-sexual  — cambiada 2026-09-17 · rastreada 2026-07-08 · rastreada sin indexar · pedida 2026-11-14 · 2 impr.
-- [ ] https://www.clinicahispanamangum.com/en/services/ultrasonido  — cambiada 2026-09-17 · rastreada 2026-07-06 · rastreada sin indexar · pedida 2026-11-14 · 2 impr.
-- [ ] https://www.clinicahispanamangum.com/en/services/alergias  — cambiada 2026-11-12 · descubierta sin indexar · pedida 2026-11-15 · 0 impr.
 - [ ] https://www.clinicahispanamangum.com/en/services/drenaje-abscesos  — cambiada 2026-09-17 · descubierta sin indexar · pedida 2026-09-25 · 0 impr.
-- [ ] https://www.clinicahispanamangum.com/en/services/examen-heces  — cambiada 2026-09-17 · desconocida · pedida 2026-09-25 · 0 impr.
-- [ ] https://www.clinicahispanamangum.com/en/services/sueros-vitaminados  — cambiada 2026-11-03 · descubierta sin indexar · pedida 2026-11-03 · 0 impr.
+- [ ] https://www.clinicahispanamangum.com/en/services/examen-heces  — cambiada 2026-09-17 · descubierta sin indexar · pedida 2026-09-25 · 0 impr.
+- [ ] https://www.clinicahispanamangum.com/en/services/extraccion-implantes  — cambiada 2026-09-17 · rastreada 2026-11-19 · rastreada sin indexar · 0 impr.
+- [ ] https://www.clinicahispanamangum.com/en/services/salud-hombre  — cambiada 2026-11-03 · rastreada 2026-06-19 · rastreada sin indexar · pedida 2026-11-04 · 0 impr.
+- [ ] https://www.clinicahispanamangum.com/en/services/sueros-vitaminados  — cambiada 2026-11-03 · desconocida · pedida 2026-11-03 · 0 impr.
 
 ## Historial (tandas pedidas)
 
@@ -246,3 +231,16 @@ Español antes que inglés y, a igualdad, más impresiones primero. Las indexada
 - [x] https://www.clinicahispanamangum.com/en/blog/infeccion-urinaria-hombre-por-que-revisar  — cambiada 2026-11-26 (post del blog semanal)
 - [x] https://www.clinicahispanamangum.com/  — cambiada 2026-11-25
 - [x] https://www.clinicahispanamangum.com/en  — cambiada 2026-11-25
+
+## Tanda 72 — cambios del 2026-11-27 (aviso I-693 pausado)  📨 ENVIADA 28/11/2026  ✅ PEDIDA 29/11/2026
+
+- [x] https://www.clinicahispanamangum.com/services/examenes-inmigracion  — cambiada 2026-11-27
+- [x] https://www.clinicahispanamangum.com/en/services/examenes-inmigracion  — cambiada 2026-11-27
+- [x] https://www.clinicahispanamangum.com/blog/guia-examen-medico-inmigracion-i693-houston  — cambiada 2026-11-27
+- [x] https://www.clinicahispanamangum.com/en/blog/guia-examen-medico-inmigracion-i693-houston  — cambiada 2026-11-27
+- [x] https://www.clinicahispanamangum.com/  — cambiada 2026-11-27
+- [x] https://www.clinicahispanamangum.com/en  — cambiada 2026-11-27
+- [x] https://www.clinicahispanamangum.com/services/examen-dot  — cambiada 2026-11-26
+- [x] https://www.clinicahispanamangum.com/en/services/examen-dot  — cambiada 2026-11-26
+- [x] https://www.clinicahispanamangum.com/services/tiroides  — cambiada 2026-11-26
+- [x] https://www.clinicahispanamangum.com/en/services/tiroides  — cambiada 2026-11-26
