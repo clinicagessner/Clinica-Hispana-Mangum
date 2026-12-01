@@ -67,6 +67,9 @@ const nextConfig: NextConfig = {
       "planificacion-familiar": "/services/anticonceptivos",
       "infecciones-vaginales": "/services/ginecologia",
       "vacunas-anticonceptivas": "/services/anticonceptivos",
+      "diagnostico-its": "/services/enfermedades-transmision-sexual",
+      "examen-hombres": "/services/salud-hombre",
+      "perfil-hormonal-hombres": "/services/salud-hombre",
     };
     const serviceRedirects = Object.entries(legacyServices).flatMap(
       ([from, to]) => [
