@@ -6,7 +6,7 @@ poner `✅ PEDIDA dd/mm/aaaa` en su encabezado. Límite: 10 peticiones al día p
 Propiedad: `https://www.clinicahispanamangum.com/`, cuenta **clinicahispanamangum@gmail.com**.
 
 <!-- tandas:auto -->
-**Estado (actualizado 2026-12-02; URL Inspection API, datos ANTIGUOS del 2026-11-30: antiguos (2026-11-30): --sin-fetch):** 90 de 106 URLs del sitemap indexadas · 16 sin indexar (9 rastreada sin indexar · 4 desconocida · 3 descubierta sin indexar).
+**Estado (actualizado 2026-12-03; URL Inspection API, datos ANTIGUOS del 2026-11-30: antiguos (2026-11-30): --sin-fetch):** 90 de 106 URLs del sitemap indexadas · 16 sin indexar (9 rastreada sin indexar · 4 desconocida · 3 descubierta sin indexar).
 
 **Orden** (`playbook/toolkit/indexacion-tandas.py`): primero las 4 páginas cambiadas en git después del último rastreo de Google y no pedidas desde el cambio; después las 11 no indexadas no pedidas en los últimos 14 días.
 Español antes que inglés y, a igualdad, más impresiones primero. Las indexadas sin cambios no entran; las tandas fijas (`📨 ENVIADA`, "cambios del …") van primero tal cual y las `✅ PEDIDA` pasan al historial.
@@ -17,7 +17,7 @@ Español antes que inglés y, a igualdad, más impresiones primero. Las indexada
 
 - [ ] https://www.clinicahispanamangum.com/blog/atencion-medica-sin-seguro-houston  — cambiada 2026-11-26
 
-## Tanda 75 — cambios del 2026-11-30 (exámenes de sangre: título y meta; con las de la tanda 68 y 2 de la 69)  📨 ENVIADA 02/12/2026
+## Tanda 75 — cambios del 2026-11-30 (exámenes de sangre: título y meta; con las de la tanda 68 y 2 de la 69)  📨 ENVIADA 03/12/2026
 
 - [ ] https://www.clinicahispanamangum.com/services/examenes-sangre  — cambiada 2026-11-30
 - [ ] https://www.clinicahispanamangum.com/en/services/examenes-sangre  — cambiada 2026-11-30
