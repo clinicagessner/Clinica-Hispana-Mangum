@@ -17,18 +17,18 @@ Español antes que inglés y, a igualdad, más impresiones primero. Las indexada
 
 - [ ] https://www.clinicahispanamangum.com/blog/atencion-medica-sin-seguro-houston  — cambiada 2026-11-26
 
-## Tanda 75 — cambios del 2026-11-30 (exámenes de sangre: título y meta; con las de la tanda 68 y 2 de la 69)  📨 ENVIADA 03/12/2026
+## Tanda 75 — cambios del 2026-11-30 (exámenes de sangre: título y meta; con las de la tanda 68 y 2 de la 69)  📨 ENVIADA 03/12/2026  ✅ PEDIDA 03/12/2026
 
-- [ ] https://www.clinicahispanamangum.com/blog/diabetes-tipo-2-jovenes-adolescentes-senales-prueba  — cambiada 2026-12-03 (post del blog semanal)
-- [ ] https://www.clinicahispanamangum.com/en/blog/diabetes-tipo-2-jovenes-adolescentes-senales-prueba  — cambiada 2026-12-03 (post del blog semanal)
-- [ ] https://www.clinicahispanamangum.com/services/examenes-sangre  — cambiada 2026-11-30
-- [ ] https://www.clinicahispanamangum.com/en/services/examenes-sangre  — cambiada 2026-11-30
-- [ ] https://www.clinicahispanamangum.com/services/electrocardiograma  — cambiada 2026-11-26
-- [ ] https://www.clinicahispanamangum.com/en/services/electrocardiograma  — cambiada 2026-11-26
-- [ ] https://www.clinicahispanamangum.com/promociones  — cambiada 2026-11-26
-- [ ] https://www.clinicahispanamangum.com/en/promociones  — cambiada 2026-11-26
-- [ ] https://www.clinicahispanamangum.com/blog/medicos-autorizados-uscis-houston-civil-surgeon  — cambiada 2026-11-26
-- [ ] https://www.clinicahispanamangum.com/en/blog/medicos-autorizados-uscis-houston-civil-surgeon  — cambiada 2026-11-26
+- [x] https://www.clinicahispanamangum.com/blog/diabetes-tipo-2-jovenes-adolescentes-senales-prueba  — cambiada 2026-12-03 (post del blog semanal)
+- [x] https://www.clinicahispanamangum.com/en/blog/diabetes-tipo-2-jovenes-adolescentes-senales-prueba  — cambiada 2026-12-03 (post del blog semanal)
+- [x] https://www.clinicahispanamangum.com/services/examenes-sangre  — cambiada 2026-11-30
+- [x] https://www.clinicahispanamangum.com/en/services/examenes-sangre  — cambiada 2026-11-30
+- [x] https://www.clinicahispanamangum.com/services/electrocardiograma  — cambiada 2026-11-26
+- [x] https://www.clinicahispanamangum.com/en/services/electrocardiograma  — cambiada 2026-11-26
+- [x] https://www.clinicahispanamangum.com/promociones  — cambiada 2026-11-26
+- [x] https://www.clinicahispanamangum.com/en/promociones  — cambiada 2026-11-26
+- [x] https://www.clinicahispanamangum.com/blog/medicos-autorizados-uscis-houston-civil-surgeon  — cambiada 2026-11-26
+- [x] https://www.clinicahispanamangum.com/en/blog/medicos-autorizados-uscis-houston-civil-surgeon  — cambiada 2026-11-26
 
 ## Tanda 78 — cambios del 2026-12-03 (devueltas de la tanda de hoy por el post del blog semanal)
 
