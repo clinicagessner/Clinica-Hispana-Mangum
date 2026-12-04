@@ -13,11 +13,15 @@ Español antes que inglés y, a igualdad, más impresiones primero. Las indexada
 5 no indexadas pedidas hace menos de 14 días quedan fuera hasta que se cumpla el plazo (la primera vuelve el 2026-12-12).
 <!-- /tandas:auto -->
 
-## Tanda 69 — cambios del 2026-11-26 (limpieza §9)  📨 ENVIADA 04/12/2026
+## Tanda 81 — cambios del 2026-12-05 (devueltas por error de GSC el 04/12)
 
-- [ ] https://www.clinicahispanamangum.com/blog/atencion-medica-sin-seguro-houston  — cambiada 2026-11-26
-- [ ] https://www.clinicahispanamangum.com/blog/salud-hombre-houston-chequeos-preventivos  — cambiada 2026-12-03
-- [ ] https://www.clinicahispanamangum.com/en/blog/salud-hombre-houston-chequeos-preventivos  — cambiada 2026-12-03
+- [ ] https://www.clinicahispanamangum.com/blog/atencion-medica-sin-seguro-houston  — cambiada 2026-12-05
+
+## Tanda 69 — cambios del 2026-11-26 (limpieza §9)  📨 ENVIADA 04/12/2026  ✅ PEDIDA 04/12/2026
+
+- [x] https://www.clinicahispanamangum.com/blog/atencion-medica-sin-seguro-houston  — cambiada 2026-11-26
+- [x] https://www.clinicahispanamangum.com/blog/salud-hombre-houston-chequeos-preventivos  — cambiada 2026-12-03
+- [x] https://www.clinicahispanamangum.com/en/blog/salud-hombre-houston-chequeos-preventivos  — cambiada 2026-12-03
 
 ## Tanda 79
 
