@@ -6,36 +6,20 @@ poner `✅ PEDIDA dd/mm/aaaa` en su encabezado. Límite: 10 peticiones al día p
 Propiedad: `https://www.clinicahispanamangum.com/`, cuenta **clinicahispanamangum@gmail.com**.
 
 <!-- tandas:auto -->
-**Estado (actualizado 2026-12-03; URL Inspection API, datos ANTIGUOS del 2026-11-30: antiguos (2026-11-30): --sin-fetch):** 90 de 106 URLs del sitemap indexadas · 16 sin indexar (9 rastreada sin indexar · 4 desconocida · 3 descubierta sin indexar).
+**Estado (actualizado 2026-12-04; URL Inspection API, datos ANTIGUOS del 2026-11-30: antiguos (2026-11-30): --sin-fetch):** 90 de 108 URLs del sitemap indexadas · 18 sin indexar (9 rastreada sin indexar · 4 desconocida · 3 descubierta sin indexar · 2 sin datos).
 
 **Orden** (`playbook/toolkit/indexacion-tandas.py`): primero las 4 páginas cambiadas en git después del último rastreo de Google y no pedidas desde el cambio; después las 11 no indexadas no pedidas en los últimos 14 días.
 Español antes que inglés y, a igualdad, más impresiones primero. Las indexadas sin cambios no entran; las tandas fijas (`📨 ENVIADA`, "cambios del …") van primero tal cual y las `✅ PEDIDA` pasan al historial.
-3 no indexadas pedidas hace menos de 14 días quedan fuera hasta que se cumpla el plazo (la primera vuelve el 2026-12-12).
+5 no indexadas pedidas hace menos de 14 días quedan fuera hasta que se cumpla el plazo (la primera vuelve el 2026-12-12).
 <!-- /tandas:auto -->
 
-## Tanda 69 — cambios del 2026-11-26 (limpieza §9)
+## Tanda 69 — cambios del 2026-11-26 (limpieza §9)  📨 ENVIADA 04/12/2026
 
 - [ ] https://www.clinicahispanamangum.com/blog/atencion-medica-sin-seguro-houston  — cambiada 2026-11-26
-
-## Tanda 75 — cambios del 2026-11-30 (exámenes de sangre: título y meta; con las de la tanda 68 y 2 de la 69)  📨 ENVIADA 03/12/2026  ✅ PEDIDA 03/12/2026
-
-- [x] https://www.clinicahispanamangum.com/blog/diabetes-tipo-2-jovenes-adolescentes-senales-prueba  — cambiada 2026-12-03 (post del blog semanal)
-- [x] https://www.clinicahispanamangum.com/en/blog/diabetes-tipo-2-jovenes-adolescentes-senales-prueba  — cambiada 2026-12-03 (post del blog semanal)
-- [x] https://www.clinicahispanamangum.com/services/examenes-sangre  — cambiada 2026-11-30
-- [x] https://www.clinicahispanamangum.com/en/services/examenes-sangre  — cambiada 2026-11-30
-- [x] https://www.clinicahispanamangum.com/services/electrocardiograma  — cambiada 2026-11-26
-- [x] https://www.clinicahispanamangum.com/en/services/electrocardiograma  — cambiada 2026-11-26
-- [x] https://www.clinicahispanamangum.com/promociones  — cambiada 2026-11-26
-- [x] https://www.clinicahispanamangum.com/en/promociones  — cambiada 2026-11-26
-- [x] https://www.clinicahispanamangum.com/blog/medicos-autorizados-uscis-houston-civil-surgeon  — cambiada 2026-11-26
-- [x] https://www.clinicahispanamangum.com/en/blog/medicos-autorizados-uscis-houston-civil-surgeon  — cambiada 2026-11-26
-
-## Tanda 78 — cambios del 2026-12-03 (devueltas de la tanda de hoy por el post del blog semanal)
-
 - [ ] https://www.clinicahispanamangum.com/blog/salud-hombre-houston-chequeos-preventivos  — cambiada 2026-12-03
 - [ ] https://www.clinicahispanamangum.com/en/blog/salud-hombre-houston-chequeos-preventivos  — cambiada 2026-12-03
 
-## Tanda 76
+## Tanda 79
 
 - [ ] https://www.clinicahispanamangum.com/en/blog/atencion-medica-sin-seguro-houston  — cambiada 2026-09-17 · rastreada 2026-09-15 · indexada · 5 impr.
 - [ ] https://www.clinicahispanamangum.com/en/services/examen-fisico-escolar  — cambiada 2026-09-17 · rastreada 2026-08-01 · indexada · 2 impr.
@@ -48,7 +32,7 @@ Español antes que inglés y, a igualdad, más impresiones primero. Las indexada
 - [ ] https://www.clinicahispanamangum.com/en/services/alergias  — cambiada 2026-11-12 · desconocida · pedida 2026-11-15 · 0 impr.
 - [ ] https://www.clinicahispanamangum.com/en/services/anticonceptivos  — cambiada 2026-10-23 · rastreada 2026-06-19 · rastreada sin indexar · pedida 2026-10-26 · 0 impr.
 
-## Tanda 77
+## Tanda 80
 
 - [ ] https://www.clinicahispanamangum.com/en/services/drenaje-abscesos  — cambiada 2026-09-17 · descubierta sin indexar · pedida 2026-09-25 · 0 impr.
 - [ ] https://www.clinicahispanamangum.com/en/services/examen-heces  — cambiada 2026-09-17 · descubierta sin indexar · pedida 2026-09-25 · 0 impr.
@@ -249,3 +233,16 @@ Español antes que inglés y, a igualdad, más impresiones primero. Las indexada
 - [x] https://www.clinicahispanamangum.com/en/services/examen-dot  — cambiada 2026-11-26
 - [x] https://www.clinicahispanamangum.com/services/tiroides  — cambiada 2026-11-26
 - [x] https://www.clinicahispanamangum.com/en/services/tiroides  — cambiada 2026-11-26
+
+## Tanda 75 — cambios del 2026-11-30 (exámenes de sangre: título y meta; con las de la tanda 68 y 2 de la 69)  📨 ENVIADA 03/12/2026  ✅ PEDIDA 03/12/2026
+
+- [x] https://www.clinicahispanamangum.com/blog/diabetes-tipo-2-jovenes-adolescentes-senales-prueba  — cambiada 2026-12-03 (post del blog semanal)
+- [x] https://www.clinicahispanamangum.com/en/blog/diabetes-tipo-2-jovenes-adolescentes-senales-prueba  — cambiada 2026-12-03 (post del blog semanal)
+- [x] https://www.clinicahispanamangum.com/services/examenes-sangre  — cambiada 2026-11-30
+- [x] https://www.clinicahispanamangum.com/en/services/examenes-sangre  — cambiada 2026-11-30
+- [x] https://www.clinicahispanamangum.com/services/electrocardiograma  — cambiada 2026-11-26
+- [x] https://www.clinicahispanamangum.com/en/services/electrocardiograma  — cambiada 2026-11-26
+- [x] https://www.clinicahispanamangum.com/promociones  — cambiada 2026-11-26
+- [x] https://www.clinicahispanamangum.com/en/promociones  — cambiada 2026-11-26
+- [x] https://www.clinicahispanamangum.com/blog/medicos-autorizados-uscis-houston-civil-surgeon  — cambiada 2026-11-26
+- [x] https://www.clinicahispanamangum.com/en/blog/medicos-autorizados-uscis-houston-civil-surgeon  — cambiada 2026-11-26
