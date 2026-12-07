@@ -13,9 +13,9 @@ Español antes que inglés y, a igualdad, más impresiones primero. Las indexada
 5 no indexadas pedidas hace menos de 14 días quedan fuera hasta que se cumpla el plazo (la primera vuelve el 2026-12-12).
 <!-- /tandas:auto -->
 
-## Tanda 81 — cambios del 2026-12-05 (devueltas por error de GSC el 04/12)  📨 ENVIADA 06/12/2026
+## Tanda 81 — cambios del 2026-12-05 (devueltas por error de GSC el 04/12)  📨 ENVIADA 06/12/2026  ✅ PEDIDA 06/12/2026
 
-- [ ] https://www.clinicahispanamangum.com/blog/atencion-medica-sin-seguro-houston  — cambiada 2026-12-05
+- [x] https://www.clinicahispanamangum.com/blog/atencion-medica-sin-seguro-houston  — cambiada 2026-12-05
 
 ## Tanda 82
 
