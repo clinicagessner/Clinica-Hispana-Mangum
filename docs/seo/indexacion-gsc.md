@@ -13,6 +13,11 @@ Español antes que inglés y, a igualdad, más impresiones primero. Las indexada
 3 no indexadas pedidas hace menos de 14 días quedan fuera hasta que se cumpla el plazo (la primera vuelve el 2026-12-12).
 <!-- /tandas:auto -->
 
+## Tanda 84 — cambios del 2026-12-10 (post del blog semanal)  📨 ENVIADA 10/12/2026
+
+- [ ] https://www.clinicahispanamangum.com/blog/alergias-invierno-casa-polvo-moho-mascotas  — cambiada 2026-12-10
+- [ ] https://www.clinicahispanamangum.com/en/blog/alergias-invierno-casa-polvo-moho-mascotas  — cambiada 2026-12-10
+
 ## Tanda 82
 
 - [ ] https://www.clinicahispanamangum.com/en/blog/atencion-medica-sin-seguro-houston  — cambiada 2026-09-17 · rastreada 2026-09-15 · indexada · 21 impr.
