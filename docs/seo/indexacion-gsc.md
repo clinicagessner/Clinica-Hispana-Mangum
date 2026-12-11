@@ -13,24 +13,24 @@ Español antes que inglés y, a igualdad, más impresiones primero. Las indexada
 5 no indexadas pedidas hace menos de 14 días quedan fuera hasta que se cumpla el plazo (la primera vuelve el 2026-12-12).
 <!-- /tandas:auto -->
 
-## Tanda 85 — cambios del 2026-12-11 (promo chequeos en familia)
+## Tanda 85 — cambios del 2026-12-11 (promo chequeos en familia)  📨 ENVIADA 11/12/2026
 
 - [ ] https://www.clinicahispanamangum.com/  — cambiada 2026-12-11
 - [ ] https://www.clinicahispanamangum.com/en  — cambiada 2026-12-11
 - [ ] https://www.clinicahispanamangum.com/promociones  — cambiada 2026-12-11
 - [ ] https://www.clinicahispanamangum.com/en/promociones  — cambiada 2026-12-11
+- [ ] https://www.clinicahispanamangum.com/services/examen-dot  — cambiada 2026-12-11 · rastreada 2026-07-05 · indexada · pedida 2026-11-28 · 23 impr.
+- [ ] https://www.clinicahispanamangum.com/en/services/examen-dot  — cambiada 2026-12-11 · rastreada 2026-07-02 · indexada · pedida 2026-11-28 · 4 impr.
 
 ## Tanda 86
 
 - [ ] https://www.clinicahispanamangum.com/services/drenaje-abscesos  — cambiada 2026-09-16 · rastreada 2026-09-17 · indexada · 31 impr.
-- [ ] https://www.clinicahispanamangum.com/services/examen-dot  — cambiada 2026-12-11 · rastreada 2026-07-05 · indexada · pedida 2026-11-28 · 23 impr.
 - [ ] https://www.clinicahispanamangum.com/en/blog/bienvenidos-clinica-hispana-mangum  — cambiada 2026-09-16 · rastreada 2026-09-09 · indexada · 90 impr.
 - [ ] https://www.clinicahispanamangum.com/en/blog/atencion-medica-sin-seguro-houston  — cambiada 2026-09-16 · rastreada 2026-09-15 · indexada · 51 impr.
 - [ ] https://www.clinicahispanamangum.com/en/services/examen-fisico-escolar  — cambiada 2026-09-16 · rastreada 2026-08-01 · indexada · 15 impr.
 - [ ] https://www.clinicahispanamangum.com/en/blog/examen-dot-cdl-camioneros-houston  — cambiada 2026-09-16 · rastreada 2026-07-02 · indexada · 11 impr.
 - [ ] https://www.clinicahispanamangum.com/en/services/infecciones-urinarias  — cambiada 2026-09-16 · rastreada 2026-07-02 · indexada · 7 impr.
 - [ ] https://www.clinicahispanamangum.com/en/services/examen-alcohol-drogas  — cambiada 2026-09-16 · rastreada 2026-09-17 · indexada · 4 impr.
-- [ ] https://www.clinicahispanamangum.com/en/services/examen-dot  — cambiada 2026-12-11 · rastreada 2026-07-02 · indexada · pedida 2026-11-28 · 4 impr.
 - [ ] https://www.clinicahispanamangum.com/en/services/extraccion-implantes  — cambiada 2026-09-16 · rastreada 2026-08-26 · indexada · 4 impr.
 
 ## Tanda 87
