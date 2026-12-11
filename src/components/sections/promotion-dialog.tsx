@@ -2,7 +2,7 @@
 
 import { useEffect, useRef } from "react";
 import Image from "next/image";
-import { Check, Clock, Navigation, PenLine, Phone, X } from "lucide-react";
+import { Check, Clock, Navigation, PenLine, Phone, X, MessageCircle } from "lucide-react";
 import { ctaButton } from "@/lib/button-styles";
 import { cn } from "@/lib/utils";
 
@@ -14,6 +14,8 @@ export interface PromotionDetail {
   price: string | null;
   blurb: string;
   includes: string[];
+  /** Botón de WhatsApp del diálogo (solo las promos que lo llevan). */
+  whatsapp?: { url: string; label: string } | null;
 }
 
 export interface PromotionDialogLabels {
@@ -146,6 +148,18 @@ export function PromotionDialog({
 
           {/* CTAs contextuales a esta promoción */}
           <div className="mt-6 flex flex-col gap-2.5">
+            {promo.whatsapp && (
+              <a
+                href={promo.whatsapp.url}
+                target="_blank"
+                rel="noopener noreferrer"
+                aria-label={`${promo.whatsapp.label} — ${promo.title}`}
+                className={cn(ctaButton({ variant: "gold", size: "md" }), "bg-[#1A7F45] text-white hover:bg-[#156B3A] focus-visible:ring-[#1A7F45]")}
+              >
+                <MessageCircle className="h-5 w-5" aria-hidden="true" />
+                {promo.whatsapp.label}
+              </a>
+            )}
             <a
               href={`tel:${contact.phone}`}
               className={cn(ctaButton({ variant: "gold", size: "md" }))}
