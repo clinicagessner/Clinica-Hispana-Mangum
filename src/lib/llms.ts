@@ -13,6 +13,7 @@ import { getAllServices } from "@/lib/services";
 import { getLocalizedFaq, getLocalizedService } from "@/lib/utils";
 import { absoluteUrl } from "@/lib/seo";
 import type { Locale } from "@/types";
+import { I693_AVISO, I693_PAUSADO, I693_POST_SLUGS, I693_SERVICE_SLUGS } from "@/lib/pausas";
 
 // llms.txt y llms-full.txt se generan desde los mismos datos que las páginas
 // (servicios, promociones, posts, FAQ, contacto), así no quedan desfasados.
@@ -23,6 +24,20 @@ const base = SITE_CONFIG.baseUrl;
 const ADDRESS = `${CONTACT_INFO.address}, ${CONTACT_INFO.city}, ${CONTACT_INFO.state} ${CONTACT_INFO.zip}`;
 const link = (text: string, path: string, locale: Locale) =>
   `[${text}](${absoluteUrl(path, locale)})`;
+
+// Coletilla del I-693 pausado: los asistentes de IA citan llms.txt tal cual.
+const pausa = (locale: Locale) =>
+  I693_PAUSADO
+    ? locale === "en"
+      ? " (Temporarily paused until further notice.)"
+      : " (Temporalmente pausado hasta nuevo aviso.)"
+    : "";
+const pausaServicio = (slug: string, locale: Locale) =>
+  I693_SERVICE_SLUGS.includes(slug) ? pausa(locale) : "";
+const pausaPost = (slug: string, locale: Locale) =>
+  I693_POST_SLUGS.includes(slug) ? pausa(locale) : "";
+const pausaTexto = (text: string, locale: Locale) =>
+  I693_PAUSADO && /I-693/.test(text) && !/paus/i.test(text) ? `${text}${pausa(locale)}` : text;
 
 const T = {
   en: {
@@ -112,11 +127,11 @@ function servicesBlock(locale: Locale, full: boolean): string[] {
     if (items.length === 0) continue;
     L.push(`### ${locale === "en" ? c.labelEn : c.label}`, "");
     for (const s of items) {
-      L.push(`- ${link(s.title, `/services/${s.slug}`, locale)}: ${s.shortDescription}`);
+      L.push(`- ${link(s.title, `/services/${s.slug}`, locale)}: ${s.shortDescription}${pausaServicio(s.slug, locale)}`);
       if (!full) continue;
       if (s.features.length) L.push(`  - ${s.features.join("; ")}`);
       for (const f of getServiceFaqs(s.slug).map((q) => getLocalizedFaq(q, locale))) {
-        L.push(`  - **${f.question}** ${f.answer}`);
+        L.push(`  - **${f.question}** ${pausaTexto(f.answer, locale)}`);
       }
     }
     L.push("");
@@ -146,7 +161,7 @@ function postsBlock(locale: Locale): string[] {
   return [
     `## ${t.posts}`,
     "",
-    ...getAllPosts(locale).map((p) => `- ${link(p.title, `/blog/${p.slug}`, locale)}: ${p.description}`),
+    ...getAllPosts(locale).map((p) => `- ${link(p.title, `/blog/${p.slug}`, locale)}: ${p.description}${pausaPost(p.slug, locale)}`),
     "",
   ];
 }
@@ -156,7 +171,7 @@ function faqBlock(locale: Locale): string[] {
   return [
     `## ${t.faq}`,
     "",
-    ...HOME_FAQS.map((f) => getLocalizedFaq(f, locale)).flatMap((f) => [`### ${f.question}`, "", f.answer, ""]),
+    ...HOME_FAQS.map((f) => getLocalizedFaq(f, locale)).flatMap((f) => [`### ${f.question}`, "", pausaTexto(f.answer, locale), ""]),
   ];
 }
 
@@ -164,8 +179,9 @@ function header(): string[] {
   return [
     `# ${T.en.title}`,
     "",
-    `> ${SITE_CONFIG.descriptionEn}`,
+    `> ${pausaTexto(SITE_CONFIG.descriptionEn, "en")}`,
     "",
+    ...(I693_PAUSADO ? [`Notice: ${I693_AVISO.en.text} All other services continue as usual.`, ""] : []),
     `## ${T.en.about}`,
     "",
     T.en.entity,
