@@ -12,6 +12,10 @@ Propiedad: `https://www.clinicahispanamangum.com/`, cuenta **clinicahispanamangu
 Español antes que inglés y, a igualdad, más impresiones primero. Las indexadas sin cambios no entran; las tandas fijas (`📨 ENVIADA`, "cambios del …") van primero tal cual y las `✅ PEDIDA` pasan al historial.
 <!-- /tandas:auto -->
 
+## Tanda 88 — cambios del 2026-12-16 (título y meta del post del implante (análisis diario)) 📨 ENVIADA 16/12/2026
+
+- [ ] https://www.clinicahispanamangum.com/blog/implante-anticonceptivo-brazo-cuando-quitarlo-retiro  — cambiada 2026-12-16
+
 ## Tanda 86
 
 - [ ] https://www.clinicahispanamangum.com/en/blog/atencion-medica-sin-seguro-houston  — cambiada 2026-09-17 · rastreada 2026-09-15 · indexada · 16 impr.
