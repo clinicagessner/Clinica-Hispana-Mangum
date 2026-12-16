@@ -106,7 +106,7 @@ export async function Hero() {
             <p className="mx-auto mt-7 max-w-xl text-lg leading-relaxed text-mint-bg/85 md:mx-0">
               {t("subtitle")}
             </p>
-            {/* Consulta inicial gratis (confirmado por el usuario, 2026-10-13) */}
+            {/* Consulta a $19: lo que promete el anuncio de Meta «Consulta 19» que aterriza aquí (Randy, 2026-12-16; sustituye a «Consulta inicial gratis») */}
             <p className="mt-5 flex justify-center md:justify-start">
               <span className="inline-flex items-center gap-2 rounded-full bg-white px-4 py-1.5 text-sm font-semibold text-gray-900 shadow-md md:text-base">
                 <Check className="h-5 w-5 shrink-0 text-green-600" aria-hidden="true" />
