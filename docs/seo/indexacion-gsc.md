@@ -6,38 +6,34 @@ poner `✅ PEDIDA dd/mm/aaaa` en su encabezado. Límite: 10 peticiones al día p
 Propiedad: `https://www.clinicahispanamangum.com/`, cuenta **clinicahispanamangum@gmail.com**.
 
 <!-- tandas:auto -->
-**Estado (actualizado 2026-12-15; URL Inspection API, datos ANTIGUOS del 2026-12-14: antiguos (2026-12-14): --sin-fetch):** 94 de 110 URLs del sitemap indexadas · 16 sin indexar (10 rastreada sin indexar · 4 descubierta sin indexar · 2 desconocida).
+**Estado (actualizado 2026-12-16; URL Inspection API, datos de hoy 2026-12-16):** 94 de 110 URLs del sitemap indexadas · 16 sin indexar (10 rastreada sin indexar · 5 descubierta sin indexar · 1 desconocida).
 
 **Orden** (`playbook/toolkit/indexacion-tandas.py`): primero las 4 páginas cambiadas en git después del último rastreo de Google y no pedidas desde el cambio; después las 13 no indexadas no pedidas en los últimos 14 días.
 Español antes que inglés y, a igualdad, más impresiones primero. Las indexadas sin cambios no entran; las tandas fijas (`📨 ENVIADA`, "cambios del …") van primero tal cual y las `✅ PEDIDA` pasan al historial.
 <!-- /tandas:auto -->
 
-## Tanda 88 — cambios del 2026-12-16 (título y meta del post del implante (análisis diario)) 📨 ENVIADA 16/12/2026  ✅ PEDIDA 16/12/2026
+## Tanda 89
 
-- [x] https://www.clinicahispanamangum.com/blog/implante-anticonceptivo-brazo-cuando-quitarlo-retiro  — cambiada 2026-12-16
-
-## Tanda 86
-
-- [ ] https://www.clinicahispanamangum.com/en/blog/atencion-medica-sin-seguro-houston  — cambiada 2026-09-17 · rastreada 2026-09-15 · indexada · 16 impr.
-- [ ] https://www.clinicahispanamangum.com/en/services/examen-fisico-escolar  — cambiada 2026-09-17 · rastreada 2026-08-01 · rastreada sin indexar · 12 impr.
-- [ ] https://www.clinicahispanamangum.com/en/services/prueba-strep  — cambiada 2026-09-17 · rastreada 2026-06-19 · rastreada sin indexar · 1 impr.
-- [ ] https://www.clinicahispanamangum.com/en/services/vacunas  — cambiada 2026-09-17 · rastreada 2026-06-19 · rastreada sin indexar · 1 impr.
-- [ ] https://www.clinicahispanamangum.com/services/examenes-inmigracion  — cambiada 2026-11-27 · rastreada 2026-07-09 · rastreada sin indexar · pedida 2026-11-28 · 4 impr.
-- [ ] https://www.clinicahispanamangum.com/services/farmacia  — cambiada 2026-11-12 · rastreada 2026-07-02 · rastreada sin indexar · pedida 2026-11-15 · 4 impr.
+- [ ] https://www.clinicahispanamangum.com/en/blog/atencion-medica-sin-seguro-houston  — cambiada 2026-09-17 · rastreada 2026-09-15 · indexada · 3 impr.
+- [ ] https://www.clinicahispanamangum.com/en/services/examen-fisico-escolar  — cambiada 2026-09-17 · rastreada 2026-08-01 · rastreada sin indexar · 1 impr.
+- [ ] https://www.clinicahispanamangum.com/en/services/prueba-strep  — cambiada 2026-09-17 · rastreada 2026-06-19 · rastreada sin indexar · 0 impr.
+- [ ] https://www.clinicahispanamangum.com/en/services/vacunas  — cambiada 2026-09-17 · rastreada 2026-06-19 · rastreada sin indexar · 0 impr.
 - [ ] https://www.clinicahispanamangum.com/services/anticonceptivos  — cambiada 2026-10-23 · descubierta sin indexar · pedida 2026-10-25 · 0 impr.
+- [ ] https://www.clinicahispanamangum.com/services/examenes-inmigracion  — cambiada 2026-11-27 · rastreada 2026-07-09 · rastreada sin indexar · pedida 2026-11-28 · 0 impr.
+- [ ] https://www.clinicahispanamangum.com/services/farmacia  — cambiada 2026-11-12 · rastreada 2026-07-02 · rastreada sin indexar · pedida 2026-11-15 · 0 impr.
 - [ ] https://www.clinicahispanamangum.com/services/vacunas  — cambiada 2026-09-17 · descubierta sin indexar · pedida 2026-09-25 · 0 impr.
-- [ ] https://www.clinicahispanamangum.com/en/services/examenes-inmigracion  — cambiada 2026-11-27 · rastreada 2026-07-02 · rastreada sin indexar · pedida 2026-11-28 · 22 impr.
-- [ ] https://www.clinicahispanamangum.com/en/services/farmacia  — cambiada 2026-11-12 · rastreada 2026-07-10 · rastreada sin indexar · pedida 2026-11-15 · 8 impr.
-
-## Tanda 87
-
-- [ ] https://www.clinicahispanamangum.com/en/services/extraccion-implantes  — cambiada 2026-09-17 · rastreada 2026-11-19 · rastreada sin indexar · 5 impr.
-- [ ] https://www.clinicahispanamangum.com/en/services/anticonceptivos  — cambiada 2026-10-23 · rastreada 2026-06-19 · rastreada sin indexar · pedida 2026-10-26 · 4 impr.
-- [ ] https://www.clinicahispanamangum.com/en/services/salud-hombre  — cambiada 2026-11-03 · rastreada 2026-06-19 · rastreada sin indexar · pedida 2026-11-04 · 3 impr.
 - [ ] https://www.clinicahispanamangum.com/en/services/alergias  — cambiada 2026-11-12 · descubierta sin indexar · pedida 2026-11-15 · 0 impr.
+- [ ] https://www.clinicahispanamangum.com/en/services/anticonceptivos  — cambiada 2026-10-23 · rastreada 2026-06-19 · rastreada sin indexar · pedida 2026-10-26 · 0 impr.
+
+## Tanda 90
+
 - [ ] https://www.clinicahispanamangum.com/en/services/drenaje-abscesos  — cambiada 2026-09-17 · desconocida · pedida 2026-09-25 · 0 impr.
 - [ ] https://www.clinicahispanamangum.com/en/services/examen-heces  — cambiada 2026-09-17 · descubierta sin indexar · pedida 2026-09-25 · 0 impr.
-- [ ] https://www.clinicahispanamangum.com/en/services/tiroides  — cambiada 2026-11-26 · desconocida · pedida 2026-11-28 · 0 impr.
+- [ ] https://www.clinicahispanamangum.com/en/services/examenes-inmigracion  — cambiada 2026-11-27 · rastreada 2026-07-02 · rastreada sin indexar · pedida 2026-11-28 · 0 impr.
+- [ ] https://www.clinicahispanamangum.com/en/services/extraccion-implantes  — cambiada 2026-09-17 · rastreada 2026-11-19 · rastreada sin indexar · 0 impr.
+- [ ] https://www.clinicahispanamangum.com/en/services/farmacia  — cambiada 2026-11-12 · rastreada 2026-07-10 · rastreada sin indexar · pedida 2026-11-15 · 0 impr.
+- [ ] https://www.clinicahispanamangum.com/en/services/salud-hombre  — cambiada 2026-11-03 · rastreada 2026-06-19 · rastreada sin indexar · pedida 2026-11-04 · 0 impr.
+- [ ] https://www.clinicahispanamangum.com/en/services/tiroides  — cambiada 2026-11-26 · descubierta sin indexar · pedida 2026-11-28 · 0 impr.
 
 ## Historial (tandas pedidas)
 
@@ -269,3 +265,7 @@ Español antes que inglés y, a igualdad, más impresiones primero. Las indexada
 - [x] https://www.clinicahispanamangum.com/en/promociones  — cambiada 2026-12-11
 - [x] https://www.clinicahispanamangum.com/services/examen-dot  — cambiada 2026-12-11 · rastreada 2026-07-05 · indexada · pedida 2026-11-28 · 23 impr.
 - [x] https://www.clinicahispanamangum.com/en/services/examen-dot  — cambiada 2026-12-11 · rastreada 2026-07-02 · indexada · pedida 2026-11-28 · 4 impr.
+
+## Tanda 88 — cambios del 2026-12-16 (título y meta del post del implante (análisis diario)) 📨 ENVIADA 16/12/2026  ✅ PEDIDA 16/12/2026
+
+- [x] https://www.clinicahispanamangum.com/blog/implante-anticonceptivo-brazo-cuando-quitarlo-retiro  — cambiada 2026-12-16
