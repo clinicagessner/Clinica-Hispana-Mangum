@@ -1,7 +1,7 @@
 ---
 title: "Implante anticonceptivo en el brazo: cuándo quitarlo"
-metaTitle: "Quitar el implante del brazo: cuándo y cómo es el retiro"
-description: "Se cumplió su tiempo, quieres embarazarte o te molesta: cuándo retirar el implante anticonceptivo del brazo, cómo es el retiro y qué método puede seguir."
+metaTitle: "¿Me puedo quitar el implante antes de tiempo? Dónde y cómo"
+description: "Sí, el implante anticonceptivo del brazo se puede quitar antes de tiempo. Dónde quitártelo en Houston (Mangum Rd), cómo es el retiro y qué método sigue."
 date: "2026-11-19"
 dateModified: "2026-11-19"
 author: "Equipo Clínica Hispana Mangum"
