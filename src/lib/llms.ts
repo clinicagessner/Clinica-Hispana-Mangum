@@ -37,7 +37,13 @@ const pausaServicio = (slug: string, locale: Locale) =>
 const pausaPost = (slug: string, locale: Locale) =>
   I693_POST_SLUGS.includes(slug) ? pausa(locale) : "";
 const pausaTexto = (text: string, locale: Locale) =>
-  I693_PAUSADO && /I-693/.test(text) && !/paus/i.test(text) ? `${text}${pausa(locale)}` : text;
+  I693_PAUSADO && /I-693/.test(text) && !/paus/i.test(text)
+    ? `${text} ${
+        locale === "en"
+          ? "(Only the I-693 immigration exam is temporarily paused until further notice; all other services continue as usual.)"
+          : "(Solo el examen de inmigración I-693 está temporalmente pausado hasta nuevo aviso; los demás servicios siguen con normalidad.)"
+      }`
+    : text;
 
 const T = {
   en: {
