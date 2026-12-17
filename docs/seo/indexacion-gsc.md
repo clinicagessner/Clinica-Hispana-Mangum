@@ -6,18 +6,18 @@ poner `✅ PEDIDA dd/mm/aaaa` en su encabezado. Límite: 10 peticiones al día p
 Propiedad: `https://www.clinicahispanamangum.com/`, cuenta **clinicahispanamangum@gmail.com**.
 
 <!-- tandas:auto -->
-**Estado (actualizado 2026-12-16; URL Inspection API, datos de hoy 2026-12-16):** 94 de 110 URLs del sitemap indexadas · 16 sin indexar (10 rastreada sin indexar · 5 descubierta sin indexar · 1 desconocida).
+**Estado (actualizado 2026-12-17; URL Inspection API, datos ANTIGUOS del 2026-12-16: antiguos (2026-12-16): --sin-fetch):** 94 de 110 URLs del sitemap indexadas · 16 sin indexar (10 rastreada sin indexar · 5 descubierta sin indexar · 1 desconocida).
 
 **Orden** (`playbook/toolkit/indexacion-tandas.py`): primero las 4 páginas cambiadas en git después del último rastreo de Google y no pedidas desde el cambio; después las 13 no indexadas no pedidas en los últimos 14 días.
 Español antes que inglés y, a igualdad, más impresiones primero. Las indexadas sin cambios no entran; las tandas fijas (`📨 ENVIADA`, "cambios del …") van primero tal cual y las `✅ PEDIDA` pasan al historial.
 <!-- /tandas:auto -->
 
-## Tanda 91 — cambios del 2026-12-16 (Consulta $19 en el hero (anuncio de Meta))
+## Tanda 91 — cambios del 2026-12-16 (Consulta $19 en el hero (anuncio de Meta))  📨 ENVIADA 17/12/2026
 
 - [ ] https://www.clinicahispanamangum.com/  — cambiada 2026-12-16
 - [ ] https://www.clinicahispanamangum.com/en  — cambiada 2026-12-16
 
-## Tanda 89
+## Tanda 92
 
 - [ ] https://www.clinicahispanamangum.com/en/blog/atencion-medica-sin-seguro-houston  — cambiada 2026-09-17 · rastreada 2026-09-15 · indexada · 3 impr.
 - [ ] https://www.clinicahispanamangum.com/en/services/examen-fisico-escolar  — cambiada 2026-09-17 · rastreada 2026-08-01 · rastreada sin indexar · 1 impr.
@@ -30,7 +30,7 @@ Español antes que inglés y, a igualdad, más impresiones primero. Las indexada
 - [ ] https://www.clinicahispanamangum.com/en/services/alergias  — cambiada 2026-11-12 · descubierta sin indexar · pedida 2026-11-15 · 0 impr.
 - [ ] https://www.clinicahispanamangum.com/en/services/anticonceptivos  — cambiada 2026-10-23 · rastreada 2026-06-19 · rastreada sin indexar · pedida 2026-10-26 · 0 impr.
 
-## Tanda 90
+## Tanda 93
 
 - [ ] https://www.clinicahispanamangum.com/en/services/drenaje-abscesos  — cambiada 2026-09-17 · desconocida · pedida 2026-09-25 · 0 impr.
 - [ ] https://www.clinicahispanamangum.com/en/services/examen-heces  — cambiada 2026-09-17 · descubierta sin indexar · pedida 2026-09-25 · 0 impr.
