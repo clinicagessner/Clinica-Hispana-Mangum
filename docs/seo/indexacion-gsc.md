@@ -13,6 +13,8 @@ Español antes que inglés y, a igualdad, más impresiones primero. Las indexada
 <!-- /tandas:auto -->
 
 ## Tanda 91 — cambios del 2026-12-16 (Consulta $19 en el hero (anuncio de Meta))  📨 ENVIADA 17/12/2026
+- [ ] https://www.clinicahispanamangum.com/blog/hongos-unas-pies-cuando-consultar-mangum  — cambiada 2026-12-17 (post del blog semanal)
+- [ ] https://www.clinicahispanamangum.com/en/blog/hongos-unas-pies-cuando-consultar-mangum  — cambiada 2026-12-17 (post del blog semanal)
 
 - [ ] https://www.clinicahispanamangum.com/  — cambiada 2026-12-16
 - [ ] https://www.clinicahispanamangum.com/en  — cambiada 2026-12-16
