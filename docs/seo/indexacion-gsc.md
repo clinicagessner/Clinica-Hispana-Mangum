@@ -12,12 +12,12 @@ Propiedad: `https://www.clinicahispanamangum.com/`, cuenta **clinicahispanamangu
 Español antes que inglés y, a igualdad, más impresiones primero. Las indexadas sin cambios no entran; las tandas fijas (`📨 ENVIADA`, "cambios del …") van primero tal cual y las `✅ PEDIDA` pasan al historial.
 <!-- /tandas:auto -->
 
-## Tanda 91 — cambios del 2026-12-16 (Consulta $19 en el hero (anuncio de Meta))  📨 ENVIADA 17/12/2026
-- [ ] https://www.clinicahispanamangum.com/blog/hongos-unas-pies-cuando-consultar-mangum  — cambiada 2026-12-17 (post del blog semanal)
-- [ ] https://www.clinicahispanamangum.com/en/blog/hongos-unas-pies-cuando-consultar-mangum  — cambiada 2026-12-17 (post del blog semanal)
+## Tanda 91 — cambios del 2026-12-16 (Consulta $19 en el hero (anuncio de Meta))  📨 ENVIADA 17/12/2026  ✅ PEDIDA 18/12/2026
+- [x] https://www.clinicahispanamangum.com/blog/hongos-unas-pies-cuando-consultar-mangum  — cambiada 2026-12-17 (post del blog semanal)
+- [x] https://www.clinicahispanamangum.com/en/blog/hongos-unas-pies-cuando-consultar-mangum  — cambiada 2026-12-17 (post del blog semanal)
 
-- [ ] https://www.clinicahispanamangum.com/  — cambiada 2026-12-16
-- [ ] https://www.clinicahispanamangum.com/en  — cambiada 2026-12-16
+- [x] https://www.clinicahispanamangum.com/  — cambiada 2026-12-16
+- [x] https://www.clinicahispanamangum.com/en  — cambiada 2026-12-16
 
 ## Tanda 92
 
