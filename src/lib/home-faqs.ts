@@ -5,15 +5,15 @@ export const HOME_FAQS: ServiceFaq[] = [
   {
     question: "¿Necesito cita para que me atiendan?",
     answer:
-      "No. Atendemos sin cita previa de lunes a domingo de 9:00 AM a 9:00 PM. También puedes llamarnos para reservar un horario.",
+      "No hace falta. En Mangum Rd recibimos pacientes sin cita los siete días, de 9:00 AM a 9:00 PM; si prefieres una hora fija, llámanos y te la apartamos.",
     questionEn: "Do I need an appointment to be seen?",
     answerEn:
-      "No. We welcome walk-ins Monday to Sunday from 9:00 AM to 9:00 PM. You can also call us to reserve a time.",
+      "No need. On Mangum Rd we see walk-in patients seven days a week, 9:00 AM to 9:00 PM; if you'd like a set time, call us and we'll hold it.",
   },
   {
     question: "¿Atienden a pacientes sin seguro médico?",
     answer:
-      "Sí. Aceptamos pacientes sin necesidad de seguro, con precios accesibles y transparentes. Pregúntanos por el costo antes de tu visita.",
+      "Sí. Aquí no se necesita seguro: pagas directo, con precios accesibles que te decimos antes de atenderte.",
     questionEn: "Do you see patients without health insurance?",
     answerEn:
       "Yes. We accept patients with no insurance needed, with affordable and transparent pricing. Ask us about the cost before your visit.",
@@ -21,10 +21,10 @@ export const HOME_FAQS: ServiceFaq[] = [
   {
     question: "¿El personal habla español?",
     answer:
-      "Sí, todo nuestro equipo te atiende 100% en español. También ofrecemos atención en inglés.",
+      "Sí. Desde la recepción hasta la consulta te hablamos en español, y si alguien de tu familia prefiere inglés, también lo atendemos en inglés.",
     questionEn: "Does the staff speak Spanish?",
     answerEn:
-      "Yes, our entire team cares for you 100% in Spanish. We also offer care in English.",
+      "Yes. From the front desk to the exam room we speak Spanish with you, and if someone in your family prefers English, we can see them in English too.",
   },
   {
     question: "¿Qué servicios ofrecen?",
@@ -61,10 +61,10 @@ export const HOME_FAQS: ServiceFaq[] = [
   {
     question: "¿Puedo tener aquí a mi médico primario?",
     answer:
-      "Sí. Muchas familias nos eligen como su médico primario y centro médico cerca de casa: consultas de medicina general, control de condiciones crónicas y laboratorio en un solo lugar.",
+      "Sí. Para muchas familias del noroeste de Houston somos el médico de cabecera: medicina general, seguimiento de diabetes, presión y otras condiciones crónicas, y laboratorio sin cambiar de lugar.",
     questionEn: "Can this clinic be my primary care doctor?",
     answerEn:
-      "Yes. Many families choose us as their primary care provider and medical center close to home: general medicine visits, chronic condition management and lab work in one place.",
+      "Yes. For many families in northwest Houston we're the go-to primary care clinic: general medicine, follow-up for diabetes, blood pressure and other chronic conditions, and lab work without changing locations.",
   },
   {
     question: "¿Es una clínica general y un centro de salud para hispanos?",

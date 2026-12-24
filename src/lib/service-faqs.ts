@@ -108,15 +108,15 @@ export const SERVICE_FAQS: Record<string, ServiceFaq[]> = {
   "ginecologia": [
     {
       question: "¿La consulta de ginecología es gratis?",
-      answer: "Sí, la consulta inicial de ginecología es gratis; los exámenes y el tratamiento se pagan aparte. La consulta ginecológica, el Papanicolaou y el ultrasonido se hacen en un mismo lugar.",
+      answer: "Sí, la primera consulta de ginecología no se cobra; solo pagas los exámenes o el tratamiento que hagan falta. En Mangum Rd tienes la consulta, el Papanicolaou y el ultrasonido en la misma clínica.",
       questionEn: "Is the gynecology visit free?",
-      answerEn: "Yes, the initial gynecology visit is free; tests and treatment are paid separately. The gynecology visit, the Pap smear and the ultrasound are done in one place.",
+      answerEn: "Yes, your first gynecology visit isn't charged; you only pay for any tests or treatment you need. On Mangum Rd you get the visit, the Pap smear and the ultrasound at the same clinic.",
     },
     {
       question: "¿Puedo hacerme el Papanicolaou si estoy en mi periodo?",
-      answer: "Es mejor esperar a que termine, porque la sangre puede alterar la muestra. Programa tu visita unos días después de tu regla y antes de la siguiente.",
+      answer: "Conviene esperar a que se te quite, ya que la sangre puede afectar el resultado. Lo ideal es venir pocos días después de que termine tu regla y antes de la próxima.",
       questionEn: "Can I get a Pap smear during my period?",
-      answerEn: "It is better to wait until it ends, because blood can affect the sample. Schedule your visit a few days after your period and before the next one.",
+      answerEn: "It's best to wait until it's over, since blood can affect the result. Ideally, come a few days after your period ends and before the next one starts.",
     },
     {
       question: "¿Qué diferencia hay entre el Papanicolaou y el cultivo vaginal?",
