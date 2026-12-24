@@ -19,6 +19,11 @@ Español antes que inglés y, a igualdad, más impresiones primero. Las indexada
 - [ ] https://www.clinicahispanamangum.com/  — cambiada 2026-12-25
 - [ ] https://www.clinicahispanamangum.com/en  — cambiada 2026-12-25
 
+## Tanda 96 — cambios del 2026-12-25 (FAQ de portada y ginecología con redacción propia)
+
+- [ ] https://www.clinicahispanamangum.com/services/ginecologia  — cambiada 2026-12-25
+- [ ] https://www.clinicahispanamangum.com/en/services/ginecologia  — cambiada 2026-12-25
+
 ## Tanda 94 — cambios del 2026-12-24 (post del blog semanal)  📨 ENVIADA 24/12/2026  ✅ PEDIDA 24/12/2026
 
 - [x] https://www.clinicahispanamangum.com/blog/vitamina-d-baja-quien-corre-riesgo-analisis-mangum  — cambiada 2026-12-24
