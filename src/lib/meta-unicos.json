@@ -246,5 +246,11 @@
  },
  "en|blog|atencion-medica-sin-seguro-houston": {
   "t": "Healthcare without insurance in Houston: your options | Mangum"
+ },
+ "es|pagina|blog": {
+  "t": "Blog de salud | Clínica Hispana Mangum"
+ },
+ "en|pagina|blog": {
+  "t": "Health blog | Clínica Hispana Mangum"
  }
 }
