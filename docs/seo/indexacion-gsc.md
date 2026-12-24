@@ -12,6 +12,13 @@ Propiedad: `https://www.clinicahispanamangum.com/`, cuenta **clinicahispanamangu
 Español antes que inglés y, a igualdad, más impresiones primero. Las indexadas sin cambios no entran; las tandas fijas (`📨 ENVIADA`, "cambios del …") van primero tal cual y las `✅ PEDIDA` pasan al historial.
 <!-- /tandas:auto -->
 
+## Tanda 95 — cambios del 2026-12-25 (Texto propio de la promoción de chequeos de año nuevo)
+
+- [ ] https://www.clinicahispanamangum.com/promociones  — cambiada 2026-12-25
+- [ ] https://www.clinicahispanamangum.com/en/promociones  — cambiada 2026-12-25
+- [ ] https://www.clinicahispanamangum.com/  — cambiada 2026-12-25
+- [ ] https://www.clinicahispanamangum.com/en  — cambiada 2026-12-25
+
 ## Tanda 94 — cambios del 2026-12-24 (post del blog semanal)  📨 ENVIADA 24/12/2026  ✅ PEDIDA 24/12/2026
 
 - [x] https://www.clinicahispanamangum.com/blog/vitamina-d-baja-quien-corre-riesgo-analisis-mangum  — cambiada 2026-12-24
