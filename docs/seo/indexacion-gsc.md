@@ -13,18 +13,18 @@ Español antes que inglés y, a igualdad, más impresiones primero. Las indexada
 2 no indexadas pedidas hace menos de 14 días quedan fuera hasta que se cumpla el plazo (la primera vuelve el 2027-01-07).
 <!-- /tandas:auto -->
 
-## Tanda 95 — cambios del 2026-12-25 (Texto propio de la promoción de chequeos de año nuevo)  📨 ENVIADA 25/12/2026
+## Tanda 95 — cambios del 2026-12-25 (Texto propio de la promoción de chequeos de año nuevo)  📨 ENVIADA 25/12/2026  ✅ PEDIDA 25/12/2026
 
-- [ ] https://www.clinicahispanamangum.com/promociones  — cambiada 2026-12-25
-- [ ] https://www.clinicahispanamangum.com/en/promociones  — cambiada 2026-12-25
-- [ ] https://www.clinicahispanamangum.com/  — cambiada 2026-12-25
-- [ ] https://www.clinicahispanamangum.com/en  — cambiada 2026-12-25
-- [ ] https://www.clinicahispanamangum.com/services/ginecologia  — cambiada 2026-12-25
-- [ ] https://www.clinicahispanamangum.com/en/services/ginecologia  — cambiada 2026-12-25
-- [ ] https://www.clinicahispanamangum.com/blog/medicos-autorizados-uscis-houston-civil-surgeon  — cambiada 2026-12-24
-- [ ] https://www.clinicahispanamangum.com/blog/laboratorio-clinico-houston-analisis-sangre  — cambiada 2026-12-24
-- [ ] https://www.clinicahispanamangum.com/en/blog/vitamina-b12-beneficios-inyecciones-houston  — cambiada 2026-12-24
-- [ ] https://www.clinicahispanamangum.com/services/electrocardiograma  — cambiada 2026-12-24
+- [x] https://www.clinicahispanamangum.com/promociones  — cambiada 2026-12-25
+- [x] https://www.clinicahispanamangum.com/en/promociones  — cambiada 2026-12-25
+- [x] https://www.clinicahispanamangum.com/  — cambiada 2026-12-25
+- [x] https://www.clinicahispanamangum.com/en  — cambiada 2026-12-25
+- [x] https://www.clinicahispanamangum.com/services/ginecologia  — cambiada 2026-12-25
+- [x] https://www.clinicahispanamangum.com/en/services/ginecologia  — cambiada 2026-12-25
+- [x] https://www.clinicahispanamangum.com/blog/medicos-autorizados-uscis-houston-civil-surgeon  — cambiada 2026-12-24
+- [x] https://www.clinicahispanamangum.com/blog/laboratorio-clinico-houston-analisis-sangre  — cambiada 2026-12-24
+- [x] https://www.clinicahispanamangum.com/en/blog/vitamina-b12-beneficios-inyecciones-houston  — cambiada 2026-12-24
+- [x] https://www.clinicahispanamangum.com/services/electrocardiograma  — cambiada 2026-12-24
 
 ## Tanda 97 — cambios del 2026-12-24 (títulos y metas propios, FAQ de portada y textos por orden de Randy)
 
