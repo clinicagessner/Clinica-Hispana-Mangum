@@ -82,7 +82,7 @@
   "Gynecology": {
     "eyebrow": "Salud de la mujer",
     "title": "Consulta de Ginecología en español",
-    "body": "Cuidamos tu salud en cada etapa con atención ginecológica integral, con la privacidad y el respeto que mereces. Papanicolaou, chequeos y orientación, todo en tu idioma.",
+    "body": "Papanicolaou, chequeos y orientación en Clínica Hispana Mangum. Privacidad y respeto en cada etapa, en Mangum Rd, Houston y en tu idioma.",
     "point1": "Papanicolaou y chequeo anual",
     "point2": "Planificación familiar y orientación",
     "point3": "Atención de infecciones y molestias",
@@ -108,7 +108,7 @@
   "Faq": {
     "eyebrow": "Preguntas frecuentes",
     "title": "Resolvemos tus dudas",
-    "subtitle": "Lo que más nos preguntan antes de la primera visita."
+    "subtitle": "Lo que más preguntan en Clínica Hispana Mangum antes de venir."
   },
   "Location": {
     "eyebrow": "Visítanos",
@@ -124,7 +124,7 @@
   "Contact": {
     "eyebrow": "Contáctanos",
     "title": "Agenda tu visita o pide información",
-    "subtitle": "Déjanos tus datos y te contactamos lo antes posible. También puedes llamarnos directamente.",
+    "subtitle": "Escribe a Clínica Hispana Mangum y te respondemos pronto; o llámanos directo.",
     "nameLabel": "Nombre completo",
     "namePlaceholder": "Tu nombre",
     "phoneLabel": "Teléfono",
@@ -154,7 +154,7 @@
   "BlogPreview": {
     "eyebrow": "Desde el blog",
     "title": "Guías de salud para la comunidad hispana",
-    "subtitle": "Información clara sobre tu salud y los servicios de la clínica.",
+    "subtitle": "Salud explicada sin rodeos por Clínica Hispana Mangum.",
     "cta": "Ver todo el blog"
   },
   "Footer": {
@@ -167,7 +167,7 @@
     "privacy": "Política de privacidad",
     "rights": "Todos los derechos reservados.",
     "developedBy": "Desarrollado por",
-    "disclaimer": "La información de este sitio es educativa y no sustituye una consulta médica."
+    "disclaimer": "El contenido de Clínica Hispana Mangum es educativo; no reemplaza la consulta médica."
   },
   "Floating": {
     "call": "Llamar",
@@ -194,7 +194,7 @@
   },
   "BlogPage": {
     "title": "Blog de salud",
-    "subtitle": "Guías y consejos de salud para la comunidad hispana de Houston.",
+    "subtitle": "Guías y consejos de salud de Clínica Hispana Mangum para la comunidad hispana.",
     "metaDescription": "Guías de salud en español de Clínica Hispana Mangum en Houston: exámenes, inmigración, diabetes, salud de la mujer y del hombre.",
     "empty": "Pronto publicaremos nuevas guías."
   },

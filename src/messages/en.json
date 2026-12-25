@@ -82,7 +82,7 @@
   "Gynecology": {
     "eyebrow": "Women's health",
     "title": "Gynecology Consultation in Spanish",
-    "body": "We care for your health at every stage with comprehensive gynecological care, with the privacy and respect you deserve. Pap smears, checkups and guidance, all in your language.",
+    "body": "Pap smears, checkups and guidance at Clínica Hispana Mangum. Privacy and respect at every stage, on Mangum Rd, Houston and in your language.",
     "point1": "Pap smear and annual checkup",
     "point2": "Family planning and guidance",
     "point3": "Care for infections and discomfort",
@@ -108,7 +108,7 @@
   "Faq": {
     "eyebrow": "Frequently asked questions",
     "title": "We answer your questions",
-    "subtitle": "The things patients ask us most before their first visit."
+    "subtitle": "What people ask Clínica Hispana Mangum before a first visit."
   },
   "Location": {
     "eyebrow": "Visit us",
@@ -124,7 +124,7 @@
   "Contact": {
     "eyebrow": "Contact us",
     "title": "Book your visit or request information",
-    "subtitle": "Leave us your details and we'll get back to you as soon as possible. You can also call us directly.",
+    "subtitle": "Write to Clínica Hispana Mangum and we reply soon, or just call.",
     "nameLabel": "Full name",
     "namePlaceholder": "Your name",
     "phoneLabel": "Phone",
@@ -154,7 +154,7 @@
   "BlogPreview": {
     "eyebrow": "From the blog",
     "title": "Health guides for the Hispanic community",
-    "subtitle": "Clear information about your health and the clinic's services.",
+    "subtitle": "Health explained plainly by Clínica Hispana Mangum.",
     "cta": "View the full blog"
   },
   "Footer": {
@@ -167,7 +167,7 @@
     "privacy": "Privacy policy",
     "rights": "All rights reserved.",
     "developedBy": "Developed by",
-    "disclaimer": "The information on this site is educational and does not replace a medical consultation."
+    "disclaimer": "Educational content from Clínica Hispana Mangum; not a substitute for seeing a clinician."
   },
   "Floating": {
     "call": "Call",
@@ -194,7 +194,7 @@
   },
   "BlogPage": {
     "title": "Health blog",
-    "subtitle": "Health guides and tips for the Hispanic community of Houston.",
+    "subtitle": "Health guides and tips from Clínica Hispana Mangum for the Hispanic community.",
     "metaDescription": "Health guides from Clínica Hispana Mangum in Houston: medical exams, immigration, diabetes, and women's and men's health.",
     "empty": "We'll publish new guides soon."
   },

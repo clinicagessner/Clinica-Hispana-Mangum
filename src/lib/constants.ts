@@ -454,16 +454,16 @@ export const SERVICES: Service[] = [
       "chronic disease clinic houston",
     ],
     features: [
-      "Diagnóstico y monitoreo de laboratorio",
-      "Control de glucosa, presión y colesterol",
-      "Ajuste de medicamentos",
       "Plan de alimentación y hábitos",
+      "Ajuste de medicamentos",
+      "Control de glucosa, presión y colesterol",
+      "Diagnóstico y monitoreo de laboratorio",
     ],
     featuresEn: [
-      "Diagnosis and lab monitoring",
-      "Glucose, blood pressure and cholesterol control",
-      "Medication adjustment",
       "Nutrition and lifestyle plan",
+      "Medication adjustment",
+      "Glucose, blood pressure and cholesterol control",
+      "Diagnosis and lab monitoring",
     ],
     longDescription: `La diabetes, la presión alta y el colesterol elevado casi nunca duelen al principio, y por eso muchas personas no saben que los tienen hasta que aparece una complicación. En Clínica Hispana Mangum el equipo médico de la clínica te ayuda a medirlos, entenderlos y mantenerlos bajo control con visitas regulares y en español.
 
@@ -536,16 +536,16 @@ We are at 2912 Mangum Rd, Suite A, in northwest Houston, open every day from 9 A
       "thyroid clinic houston",
     ],
     features: [
-      "Pruebas de función tiroidea (TSH, T3, T4)",
-      "Diagnóstico de hipo e hipertiroidismo",
-      "Tratamiento y ajuste de medicamentos",
       "Seguimiento en español",
+      "Tratamiento y ajuste de medicamentos",
+      "Diagnóstico de hipo e hipertiroidismo",
+      "Pruebas de función tiroidea (TSH, T3, T4)",
     ],
     featuresEn: [
-      "Thyroid function tests (TSH, T3, T4)",
-      "Diagnosis of hypo- and hyperthyroidism",
-      "Treatment and medication adjustment",
       "Follow-up in Spanish",
+      "Treatment and medication adjustment",
+      "Diagnosis of hypo- and hyperthyroidism",
+      "Thyroid function tests (TSH, T3, T4)",
     ],
     longDescription: `La tiroides es una glándula pequeña en el cuello que controla el ritmo con que el cuerpo usa la energía. Cuando trabaja lento o acelerado, los síntomas se confunden con cansancio, estrés o cambios de peso. Un análisis de sangre sencillo aclara la duda.
 
@@ -626,16 +626,16 @@ We are at 2912 Mangum Rd, Suite A, in northwest Houston, open every day from 9 A
       "allergy clinic houston",
     ],
     features: [
-      "Evaluación de síntomas y desencadenantes",
-      "Tratamiento de alergias respiratorias y de piel",
-      "Manejo de rinitis y congestión",
       "Atención en español",
+      "Manejo de rinitis y congestión",
+      "Tratamiento de alergias respiratorias y de piel",
+      "Evaluación de síntomas y desencadenantes",
     ],
     featuresEn: [
-      "Evaluation of symptoms and triggers",
-      "Treatment of respiratory and skin allergies",
-      "Management of rhinitis and congestion",
       "Care in Spanish",
+      "Management of rhinitis and congestion",
+      "Treatment of respiratory and skin allergies",
+      "Evaluation of symptoms and triggers",
     ],
     longDescription: `Estornudos todas las mañanas, ojos que pican en primavera o ronchas después de comer algo: las alergias son muy comunes en Houston, donde el polen, el moho y la humedad están presentes casi todo el año. Con un buen diagnóstico se pueden controlar y dejar de afectar tu sueño y tu trabajo.
 
@@ -710,16 +710,16 @@ We are at 2912 Mangum Rd, Suite A, in northwest Houston, open every day from 9 A
       "respiratory illness houston",
     ],
     features: [
-      "Prueba rápida de flu y COVID",
-      "Diagnóstico el mismo día",
-      "Tratamiento de gripe, tos y bronquitis",
       "Atención sin cita en español",
+      "Tratamiento de gripe, tos y bronquitis",
+      "Diagnóstico el mismo día",
+      "Prueba rápida de flu y COVID",
     ],
     featuresEn: [
-      "Rapid flu and COVID testing",
-      "Same-day diagnosis",
-      "Treatment of flu, cough and bronchitis",
       "Walk-in care in Spanish",
+      "Treatment of flu, cough and bronchitis",
+      "Same-day diagnosis",
+      "Rapid flu and COVID testing",
     ],
     longDescription: `Fiebre, dolor de cuerpo, tos y garganta irritada pueden ser gripe, COVID-19, una infección de garganta o un resfriado común. Se parecen mucho, pero no se tratan igual. En Clínica Hispana Mangum hacemos pruebas rápidas en la misma visita, sin cita, para saber qué tienes y empezar el tratamiento correcto.
 
@@ -802,16 +802,16 @@ We are at 2912 Mangum Rd, Suite A, in northwest Houston, open every day from 9 A
       "kids physical houston",
     ],
     features: [
-      "Examen físico completo",
-      "Revisión de signos vitales",
-      "Formularios escolares y deportivos llenados",
       "Atención en español",
+      "Formularios escolares y deportivos llenados",
+      "Revisión de signos vitales",
+      "Examen físico completo",
     ],
     featuresEn: [
-      "Complete physical exam",
-      "Vital-signs check",
-      "School and sports forms completed",
       "Care in Spanish",
+      "School and sports forms completed",
+      "Vital-signs check",
+      "Complete physical exam",
     ],
     longDescription: `Muchas escuelas, ligas y campamentos piden un examen físico antes de empezar el año o la temporada. En Clínica Hispana Mangum lo hacemos sin cita y llenamos el formulario durante la visita, para que tu hijo o hija pueda entrar a clases o al equipo sin retrasos.
 
@@ -901,22 +901,22 @@ We are at 2912 Mangum Rd, Suite A, in northwest Houston, open every day from 9 A
       "vaginal infection treatment houston",
     ],
     features: [
-      "Papanicolaou y chequeo ginecológico",
-      "Cultivos vaginales",
-      "Tratamiento de infecciones vaginales",
       "Ultrasonido pélvico en la clínica",
       "Anticonceptivos: pastillas e inyección",
       "Atención privada en español",
       "Papanicolaou y ultrasonido en un mismo lugar",
+      "Papanicolaou y chequeo ginecológico",
+      "Cultivos vaginales",
+      "Tratamiento de infecciones vaginales",
     ],
     featuresEn: [
-      "Pap smear and gynecological checkup",
-      "Vaginal cultures",
-      "Treatment of vaginal infections",
       "Pelvic ultrasound at the clinic",
       "Birth control: pills and the shot",
       "Private care in Spanish",
       "Pap smear and ultrasound in one place",
+      "Pap smear and gynecological checkup",
+      "Vaginal cultures",
+      "Treatment of vaginal infections",
     ],
     longDescription: `Muchas mujeres posponen su revisión ginecológica por falta de tiempo, por pena o porque no encuentran quién las atienda en su idioma. En Clínica Hispana Mangum el equipo médico de la clínica te atiende en un consultorio privado, sin cita y en español, y te explica cada paso antes de empezar. Somos tu clínica para la mujer en Mangum Rd: llega cuando puedas o llama para agendar tu cita; la consulta inicial es gratis y los exámenes y el tratamiento se pagan aparte.
 
@@ -1051,16 +1051,16 @@ You do not need health insurance, and we accept cash, cards and Apple Pay. We ar
       "pregnancy testing houston",
     ],
     features: [
-      "Prueba de embarazo confiable",
-      "Confirmación médica",
-      "Orientación sobre próximos pasos",
       "Atención en español",
+      "Orientación sobre próximos pasos",
+      "Confirmación médica",
+      "Prueba de embarazo confiable",
     ],
     featuresEn: [
-      "Reliable pregnancy test",
-      "Medical confirmation",
-      "Guidance on next steps",
       "Care in Spanish",
+      "Guidance on next steps",
+      "Medical confirmation",
+      "Reliable pregnancy test",
     ],
     longDescription: `Un retraso en la regla trae muchas preguntas. Confirmar el embarazo con personal de salud te da un resultado claro y, sobre todo, te orienta sobre qué hacer después, tanto si lo buscabas como si no. En Clínica Hispana Mangum la prueba se hace sin cita y con total privacidad.
 
@@ -1139,16 +1139,16 @@ We are at 2912 Mangum Rd, Suite A, in northwest Houston, open every day from 9 A
       "birth control pills houston",
     ],
     features: [
-      "Orientación personalizada",
-      "Pastillas e inyección anticonceptiva",
-      "Inicio y seguimiento del método",
       "Atención en español",
+      "Inicio y seguimiento del método",
+      "Pastillas e inyección anticonceptiva",
+      "Orientación personalizada",
     ],
     featuresEn: [
-      "Personalized guidance",
-      "Birth control pills and injection",
-      "Method start and follow-up",
       "Care in Spanish",
+      "Method start and follow-up",
+      "Birth control pills and injection",
+      "Personalized guidance",
     ],
     longDescription: `Elegir un método anticonceptivo depende de tu salud, tus planes y tu estilo de vida. No existe uno "mejor" para todas. En Clínica Hispana Mangum el equipo médico de la clínica te explica las opciones en español, revisa tu salud y te ayuda a empezar el método que mejor te funcione.
 
@@ -1239,16 +1239,16 @@ We are at 2912 Mangum Rd, Suite A, in northwest Houston, open every day from 9 A
       "birth control implant removal houston",
     ],
     features: [
-      "Procedimiento ambulatorio",
-      "Anestesia local",
-      "Personal capacitado",
       "Cuidado posterior explicado",
+      "Personal capacitado",
+      "Anestesia local",
+      "Procedimiento ambulatorio",
     ],
     featuresEn: [
-      "Outpatient procedure",
-      "Local anesthesia",
-      "Trained staff",
       "After-care explained",
+      "Trained staff",
+      "Local anesthesia",
+      "Outpatient procedure",
     ],
     longDescription: `El implante anticonceptivo es una varilla pequeña y flexible que se coloca debajo de la piel del brazo. Cuando se cumple su tiempo, cuando buscas un embarazo o si te causa molestias, se puede retirar con un procedimiento corto en la clínica.
 
@@ -1332,20 +1332,20 @@ We are at 2912 Mangum Rd, Suite A, in northwest Houston, open every day from 9 A
       "male hormone panel houston",
     ],
     features: [
-      "Antígeno prostático (PSA)",
-      "Nivel de testosterona",
-      "Chequeo general del hombre",
       "Vejiga hiperactiva y escapes de orina",
       "Resultados explicados en español",
       "Consulta de urología en español",
+      "Antígeno prostático (PSA)",
+      "Nivel de testosterona",
+      "Chequeo general del hombre",
     ],
     featuresEn: [
-      "Prostate antigen (PSA)",
-      "Testosterone level",
-      "General men's checkup",
       "Overactive bladder and urine leaks",
       "Results explained in Spanish",
       "Urology visit in Spanish",
+      "Prostate antigen (PSA)",
+      "Testosterone level",
+      "General men's checkup",
     ],
     longDescription: `Muchos hombres solo van a consulta cuando algo duele. El problema es que la próstata, la presión o el azúcar pueden cambiar durante años sin dar síntomas. En Clínica Hispana Mangum hacemos tus exámenes sin cita y el equipo médico de la clínica te explica los resultados en español, claro y sin rodeos.
 
@@ -1461,16 +1461,16 @@ You do not need insurance, and we accept cash, cards and Apple Pay. We are at 29
       "clinical lab houston",
     ],
     features: [
-      "Biometría y química sanguínea",
-      "Glucosa, colesterol y triglicéridos",
-      "Pruebas de tiroides, hígado y riñón",
       "Resultados explicados en español",
+      "Pruebas de tiroides, hígado y riñón",
+      "Glucosa, colesterol y triglicéridos",
+      "Biometría y química sanguínea",
     ],
     featuresEn: [
-      "CBC and blood chemistry",
-      "Glucose, cholesterol and triglycerides",
-      "Thyroid, liver and kidney tests",
       "Results explained in Spanish",
+      "Thyroid, liver and kidney tests",
+      "Glucose, cholesterol and triglycerides",
+      "CBC and blood chemistry",
     ],
     longDescription: `Un análisis de sangre dice mucho más de lo que parece: puede mostrar azúcar alta, anemia, colesterol elevado o problemas de riñón, hígado o tiroides antes de que notes molestias. En Clínica Hispana Mangum tomamos la muestra en la misma visita, sin cita, y el equipo médico de la clínica revisa contigo los resultados en español.
 
@@ -1569,16 +1569,16 @@ We are at 2912 Mangum Rd, Suite A, in northwest Houston, open every day from 9 A
       "uti doctor houston",
     ],
     features: [
-      "Examen de orina en la clínica",
-      "Diagnóstico de infección urinaria",
-      "Tratamiento el mismo día",
       "Atención sin cita en español",
+      "Tratamiento el mismo día",
+      "Diagnóstico de infección urinaria",
+      "Examen de orina en la clínica",
     ],
     featuresEn: [
-      "In-clinic urinalysis",
-      "Diagnosis of urinary infection",
-      "Same-day treatment",
       "Walk-in care in Spanish",
+      "Same-day treatment",
+      "Diagnosis of urinary infection",
+      "In-clinic urinalysis",
     ],
     longDescription: `Ardor al orinar, ganas de ir al baño a cada rato y sentir que no terminas de vaciar la vejiga son las señales típicas de una infección urinaria. Es muy común, sobre todo en mujeres, y se trata bien si se atiende a tiempo. En Clínica Hispana Mangum hacemos el examen de orina en la visita y, si hay infección, empezamos el tratamiento ese mismo día.
 
@@ -1663,16 +1663,16 @@ We are at 2912 Mangum Rd, Suite A, in northwest Houston, open every day from 9 A
       "stool lab houston",
     ],
     features: [
-      "Análisis de heces fecales",
-      "Detección de parásitos e infecciones",
-      "Evaluación de síntomas digestivos",
       "Resultados explicados en español",
+      "Evaluación de síntomas digestivos",
+      "Detección de parásitos e infecciones",
+      "Análisis de heces fecales",
     ],
     featuresEn: [
-      "Stool analysis",
-      "Detection of parasites and infections",
-      "Digestive symptom evaluation",
       "Results explained in Spanish",
+      "Digestive symptom evaluation",
+      "Detection of parasites and infections",
+      "Stool analysis",
     ],
     longDescription: `Diarrea que no se quita, dolor de estómago, gases o sangre en las heces son molestias incómodas de contar, pero importantes de revisar. Un examen de heces ayuda a encontrar parásitos, infecciones o sangrado oculto. En Clínica Hispana Mangum te damos el recipiente y las instrucciones para tomar la muestra en casa.
 
@@ -1763,16 +1763,16 @@ We are at 2912 Mangum Rd, Suite A, in northwest Houston, open every day from 9 A
       "strep throat doctor houston",
     ],
     features: [
-      "Prueba rápida de estreptococo",
-      "Resultado el mismo día",
-      "Tratamiento si es positivo",
       "Atención sin cita en español",
+      "Tratamiento si es positivo",
+      "Resultado el mismo día",
+      "Prueba rápida de estreptococo",
     ],
     featuresEn: [
-      "Rapid strep test",
-      "Same-day result",
-      "Treatment if positive",
       "Walk-in care in Spanish",
+      "Treatment if positive",
+      "Same-day result",
+      "Rapid strep test",
     ],
     longDescription: `No todo dolor de garganta necesita antibiótico. La mayoría los causan virus, pero la faringitis por estreptococo del grupo A sí requiere tratamiento para evitar complicaciones. La prueba rápida de strep permite saberlo en la misma visita, sin cita.
 
@@ -1861,16 +1861,16 @@ We are at 2912 Mangum Rd, Suite A, in northwest Houston, open every day from 9 A
       "tb skin test houston",
     ],
     features: [
-      "Prueba cutánea de tuberculosis (PPD)",
-      "Lectura del resultado",
-      "Útil para trabajo y escuela",
       "Atención en español",
+      "Útil para trabajo y escuela",
+      "Lectura del resultado",
+      "Prueba cutánea de tuberculosis (PPD)",
     ],
     featuresEn: [
-      "Tuberculosis skin test (PPD)",
-      "Result reading",
-      "Useful for work and school",
       "Care in Spanish",
+      "Useful for work and school",
+      "Result reading",
+      "Tuberculosis skin test (PPD)",
     ],
     longDescription: `Muchos trabajos en escuelas, guarderías, hospitales y asilos, además de algunas escuelas y programas, piden una prueba de tuberculosis. En Clínica Hispana Mangum aplicamos la **prueba cutánea (PPD)** y te damos la cita para leerla y el documento con tu resultado.
 
@@ -1943,16 +1943,16 @@ We are at 2912 Mangum Rd, Suite A, in northwest Houston, open every day from 9 A
       "sti testing houston",
     ],
     features: [
-      "Pruebas confidenciales y sin juicios",
-      "Evaluación de síntomas y riesgo",
-      "Tratamiento disponible",
       "Atención en español",
+      "Tratamiento disponible",
+      "Evaluación de síntomas y riesgo",
+      "Pruebas confidenciales y sin juicios",
     ],
     featuresEn: [
-      "Confidential, judgment-free testing",
-      "Symptom and risk assessment",
-      "Treatment available",
       "Care in Spanish",
+      "Treatment available",
+      "Symptom and risk assessment",
+      "Confidential, judgment-free testing",
     ],
     longDescription: `Muchas infecciones de transmisión sexual no dan ningún síntoma y aun así pueden causar infertilidad o contagiar a tu pareja. Hacerte la prueba es una forma de cuidarte, no un motivo de vergüenza. En Clínica Hispana Mangum las pruebas son **confidenciales** y el equipo médico te atiende con respeto y sin juicios.
 
@@ -2047,16 +2047,16 @@ We are at 2912 Mangum Rd, Suite A, in northwest Houston, open every day from 9 A
       "drug screening houston",
     ],
     features: [
-      "Prueba de drogas para empleo",
-      "Prueba de alcohol",
-      "Proceso rápido",
       "Documentación del resultado",
+      "Proceso rápido",
+      "Prueba de alcohol",
+      "Prueba de drogas para empleo",
     ],
     featuresEn: [
-      "Drug test for employment",
-      "Alcohol test",
-      "Fast process",
       "Result documentation",
+      "Fast process",
+      "Alcohol test",
+      "Drug test for employment",
     ],
     longDescription: `Muchas empresas piden una prueba de drogas o alcohol antes de contratar, después de un accidente o de forma aleatoria. En Clínica Hispana Mangum hacemos la prueba sin cita, de forma discreta, y te entregamos la documentación del resultado para tu empleador o trámite.
 
@@ -2143,16 +2143,16 @@ We are at 2912 Mangum Rd, Suite A, in northwest Houston, open every day from 9 A
       "ecg houston spanish",
     ],
     features: [
-      "Estudio rápido y sin dolor",
-      "Evaluación del ritmo cardiaco",
-      "Útil para exámenes médicos",
       "Resultados en español",
+      "Útil para exámenes médicos",
+      "Evaluación del ritmo cardiaco",
+      "Estudio rápido y sin dolor",
     ],
     featuresEn: [
-      "Fast and painless test",
-      "Heart-rhythm evaluation",
-      "Useful for medical exams",
       "Results in Spanish",
+      "Useful for medical exams",
+      "Heart-rhythm evaluation",
+      "Fast and painless test",
     ],
     longDescription: `El electrocardiograma (EKG o ECG) registra la actividad eléctrica del corazón en pocos minutos. Es un estudio rápido, sin dolor y sin radiación, y muchas veces es el primer paso para revisar palpitaciones, mareos o un requisito médico antes de una cirugía o un deporte.
 
@@ -2245,16 +2245,16 @@ We are at 2912 Mangum Rd, Suite A, in northwest Houston, open every day from 9 A
       "abdominal ultrasound houston",
     ],
     features: [
-      "Ultrasonido abdominal y pélvico",
-      "Ultrasonido de embarazo",
-      "Equipo moderno",
       "Atención en español",
+      "Equipo moderno",
+      "Ultrasonido de embarazo",
+      "Ultrasonido abdominal y pélvico",
     ],
     featuresEn: [
-      "Abdominal and pelvic ultrasound",
-      "Pregnancy ultrasound",
-      "Modern equipment",
       "Care in Spanish",
+      "Modern equipment",
+      "Pregnancy ultrasound",
+      "Abdominal and pelvic ultrasound",
     ],
     longDescription: `El ultrasonido usa ondas de sonido para ver órganos por dentro, sin agujas y **sin radiación**, por eso es seguro también durante el embarazo. En Clínica Hispana Mangum hacemos estudios de ultrasonido en la clínica y el equipo médico te explica qué se vio y cuáles son los siguientes pasos.
 
@@ -2348,16 +2348,16 @@ We are at 2912 Mangum Rd, Suite A, in northwest Houston, open every day from 9 A
       "dot medical exam houston",
     ],
     features: [
-      "Certificado DOT al terminar el examen",
-      "Para licencia CDL",
-      "Proceso rápido",
       "Atención en español",
+      "Proceso rápido",
+      "Para licencia CDL",
+      "Certificado DOT al terminar el examen",
     ],
     featuresEn: [
-      "DOT certificate when the exam is done",
-      "For CDL license",
-      "Fast process",
       "Care in Spanish",
+      "Fast process",
+      "For CDL license",
+      "DOT certificate when the exam is done",
     ],
     longDescription: `Todo conductor que maneja un vehículo comercial en rutas interestatales necesita un certificado médico DOT vigente para su licencia CDL. En Clínica Hispana Mangum hacemos el examen físico DOT sin cita y te explicamos cada parte en español.
 
@@ -2454,16 +2454,16 @@ You do not need insurance. Ask us for the price before you come; we accept cash,
       "uscis authorized doctor houston",
     ],
     features: [
-      "Médico autorizado (civil surgeon)",
-      "Formulario I-693 sellado",
-      "Vacunas requeridas disponibles",
       "Proceso explicado en español",
+      "Vacunas requeridas disponibles",
+      "Formulario I-693 sellado",
+      "Médico autorizado (civil surgeon)",
     ],
     featuresEn: [
-      "Authorized civil surgeon",
-      "Sealed Form I-693",
-      "Required vaccines available",
       "Process explained in Spanish",
+      "Required vaccines available",
+      "Sealed Form I-693",
+      "Authorized civil surgeon",
     ],
     longDescription: `Para ajustar tu estatus a residente permanente, USCIS pide el formulario I-693, y solo puede firmarlo un médico designado como civil surgeon. En Clínica Hispana Mangum ese examen lo hace un civil surgeon autorizado por USCIS, con explicaciones en español en cada paso.
 
@@ -2556,16 +2556,16 @@ Visit us at 2912 Mangum Rd, Suite A, Houston, TX 77092, every day from 9 AM to 9
       "tdap vaccine houston",
     ],
     features: [
-      "Vacuna contra la influenza (flu)",
-      "Toxoide tetánico",
-      "Aplicación por personal médico",
       "Atención en español",
+      "Aplicación por personal médico",
+      "Toxoide tetánico",
+      "Vacuna contra la influenza (flu)",
     ],
     featuresEn: [
-      "Influenza (flu) vaccine",
-      "Tetanus toxoid",
-      "Administered by medical staff",
       "Care in Spanish",
+      "Administered by medical staff",
+      "Tetanus toxoid",
+      "Influenza (flu) vaccine",
     ],
     longDescription: `Las vacunas son una de las formas más sencillas de evitar enfermedades graves. En Clínica Hispana Mangum aplicamos la **vacuna contra la influenza (flu)** y el **refuerzo contra el tétanos**, sin cita, y te orientamos sobre qué otras vacunas te tocan según tu edad.
 
@@ -2650,16 +2650,16 @@ We are at 2912 Mangum Rd, Suite A, in northwest Houston, open every day from 9 A
       "vitamin drip houston",
     ],
     features: [
-      "Suero de vitamina B12",
-      "Evaluación antes de aplicarlo",
-      "Aplicación por personal médico",
       "Atención en español",
+      "Aplicación por personal médico",
+      "Evaluación antes de aplicarlo",
+      "Suero de vitamina B12",
     ],
     featuresEn: [
-      "Vitamin B12 IV drip",
-      "Evaluation before starting",
-      "Administered by medical staff",
       "Care in Spanish",
+      "Administered by medical staff",
+      "Evaluation before starting",
+      "Vitamin B12 IV drip",
     ],
     longDescription: `El suero que se aplica en Clínica Hispana Mangum es de vitamina B12: la vitamina entra directamente en la vena (terapia IV). El equipo médico de la clínica hace una evaluación breve antes de aplicarlo y vigila la aplicación de principio a fin.
 
@@ -2732,16 +2732,16 @@ We are at 2912 Mangum Rd, Suite A, in northwest Houston, open every day from 9 A
       "cut treatment houston",
     ],
     features: [
-      "Cierre de heridas con suturas",
-      "Limpieza y desinfección",
-      "Atención sin cita previa",
       "Indicaciones de cuidado posterior",
+      "Atención sin cita previa",
+      "Limpieza y desinfección",
+      "Cierre de heridas con suturas",
     ],
     featuresEn: [
-      "Wound closure with sutures",
-      "Cleaning and disinfection",
-      "Walk-ins welcome",
       "After-care instructions",
+      "Walk-ins welcome",
+      "Cleaning and disinfection",
+      "Wound closure with sutures",
     ],
     longDescription: `Una cortada en la cocina, en el trabajo o jugando puede necesitar puntos para cerrar bien y dejar menos cicatriz. En Clínica Hispana Mangum atendemos heridas sin cita: las limpiamos, aplicamos anestesia local y las cerramos con suturas cuando hace falta.
 
@@ -2844,16 +2844,16 @@ We are at 2912 Mangum Rd, Suite A, in northwest Houston, open every day from 9 A
       "wound cleaning houston",
     ],
     features: [
-      "Limpieza y desinfección",
-      "Cambio de vendajes",
-      "Seguimiento de la cicatrización",
       "Atención en español",
+      "Seguimiento de la cicatrización",
+      "Cambio de vendajes",
+      "Limpieza y desinfección",
     ],
     featuresEn: [
-      "Cleaning and disinfection",
-      "Dressing changes",
-      "Healing follow-up",
       "Care in Spanish",
+      "Healing follow-up",
+      "Dressing changes",
+      "Cleaning and disinfection",
     ],
     longDescription: `Una herida que no se cuida bien puede infectarse o tardar semanas en cerrar. En Clínica Hispana Mangum limpiamos, curamos y cambiamos vendajes, y damos seguimiento hasta que la herida cicatriza, sin cita.
 
@@ -2952,16 +2952,16 @@ We are at 2912 Mangum Rd, Suite A, in northwest Houston, open every day from 9 A
       "lipoma removal houston",
     ],
     features: [
-      "Procedimientos ambulatorios",
-      "Anestesia local",
-      "Extracción de lunares, quistes y lipomas",
       "Cuidado posterior explicado",
+      "Extracción de lunares, quistes y lipomas",
+      "Anestesia local",
+      "Procedimientos ambulatorios",
     ],
     featuresEn: [
-      "Outpatient procedures",
-      "Local anesthesia",
-      "Removal of moles, cysts and lipomas",
       "After-care explained",
+      "Removal of moles, cysts and lipomas",
+      "Local anesthesia",
+      "Outpatient procedures",
     ],
     longDescription: `Un lunar que molesta con la ropa, un quiste que se inflama o una bolita de grasa que crece pueden retirarse con un procedimiento corto en la clínica, con anestesia local y sin hospitalización. En Clínica Hispana Mangum el equipo médico de la clínica evalúa la lesión, te explica el procedimiento y te da indicaciones claras para la recuperación.
 
@@ -3072,16 +3072,16 @@ We are at 2912 Mangum Rd, Suite A, in northwest Houston, open every day from 9 A
       "boil treatment houston",
     ],
     features: [
-      "Drenaje del absceso",
-      "Limpieza y desinfección",
-      "Anestesia local",
       "Indicaciones de cuidado posterior",
+      "Anestesia local",
+      "Limpieza y desinfección",
+      "Drenaje del absceso",
     ],
     featuresEn: [
-      "Abscess drainage",
-      "Cleaning and disinfection",
-      "Local anesthesia",
       "After-care instructions",
+      "Local anesthesia",
+      "Cleaning and disinfection",
+      "Abscess drainage",
     ],
     longDescription: `Un absceso es una bolsa de pus debajo de la piel: se ve como una bola roja, caliente y muy dolorosa que va creciendo. Muchas veces no se cura solo con antibiótico y necesita drenarse. En Clínica Hispana Mangum lo atendemos sin cita, con anestesia local, para aliviar el dolor y evitar que la infección avance.
 
@@ -3174,16 +3174,16 @@ We are at 2912 Mangum Rd, Suite A, in northwest Houston, open every day from 9 A
       "toenail doctor houston",
     ],
     features: [
-      "Tratamiento de la uña encarnada",
-      "Anestesia local",
-      "Alivio del dolor",
       "Indicaciones de cuidado posterior",
+      "Alivio del dolor",
+      "Anestesia local",
+      "Tratamiento de la uña encarnada",
     ],
     featuresEn: [
-      "Ingrown toenail treatment",
-      "Local anesthesia",
-      "Pain relief",
       "After-care instructions",
+      "Pain relief",
+      "Local anesthesia",
+      "Ingrown toenail treatment",
     ],
     longDescription: `Una uña encarnada se clava en la piel del dedo, casi siempre del dedo gordo del pie, y causa dolor, enrojecimiento y a veces pus. Cuando no mejora con cuidados en casa, se puede tratar en la clínica con un procedimiento sencillo y anestesia local; el procedimiento se hace en la consulta y te explicamos los cuidados para que se recupere bien.
 
@@ -3284,16 +3284,16 @@ We are at 2912 Mangum Rd, Suite A, in northwest Houston, open every day from 9 A
       "medications at the clinic houston",
     ],
     features: [
-      "Farmacia en el mismo local de la clínica",
-      "Compras lo que te recetó el equipo médico al salir",
-      "Medicamentos de marca y genéricos",
       "Explicación de cada medicamento en español",
+      "Medicamentos de marca y genéricos",
+      "Compras lo que te recetó el equipo médico al salir",
+      "Farmacia en el mismo local de la clínica",
     ],
     featuresEn: [
-      "Pharmacy in the same building as the clinic",
-      "Buy what our medical team prescribed on your way out",
-      "Brand-name and generic medications",
       "Each medication explained in Spanish",
+      "Brand-name and generic medications",
+      "Buy what our medical team prescribed on your way out",
+      "Pharmacy in the same building as the clinic",
     ],
     longDescription: `Después de la consulta, lo último que quieres es manejar a otra parte para buscar tus medicamentos. En Clínica Hispana Mangum tenemos farmacia en la clínica: al terminar tu consulta compras aquí mismo los medicamentos que te recetó el equipo médico y sales con el tratamiento y las explicaciones en tu idioma, sin hacer otra parada.
 
