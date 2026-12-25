@@ -6,31 +6,28 @@ poner `✅ PEDIDA dd/mm/aaaa` en su encabezado. Límite: 10 peticiones al día p
 Propiedad: `https://www.clinicahispanamangum.com/`, cuenta **clinicahispanamangum@gmail.com**.
 
 <!-- tandas:auto -->
-**Estado (actualizado 2026-12-24; URL Inspection API, datos ANTIGUOS del 2026-12-21: antiguos (2026-12-21): --sin-fetch):** 97 de 114 URLs del sitemap indexadas · 17 sin indexar (9 rastreada sin indexar · 3 descubierta sin indexar · 3 desconocida · 2 sin datos).
+**Estado (actualizado 2026-12-25; URL Inspection API, datos ANTIGUOS del 2026-12-21: antiguos (2026-12-21): --sin-fetch):** 97 de 114 URLs del sitemap indexadas · 17 sin indexar (9 rastreada sin indexar · 3 descubierta sin indexar · 3 desconocida · 2 sin datos).
 
 **Orden** (`playbook/toolkit/indexacion-tandas.py`): primero las 5 páginas cambiadas en git después del último rastreo de Google y no pedidas desde el cambio; después las 13 no indexadas no pedidas en los últimos 14 días.
 Español antes que inglés y, a igualdad, más impresiones primero. Las indexadas sin cambios no entran; las tandas fijas (`📨 ENVIADA`, "cambios del …") van primero tal cual y las `✅ PEDIDA` pasan al historial.
 2 no indexadas pedidas hace menos de 14 días quedan fuera hasta que se cumpla el plazo (la primera vuelve el 2027-01-07).
 <!-- /tandas:auto -->
 
-## Tanda 95 — cambios del 2026-12-25 (Texto propio de la promoción de chequeos de año nuevo)
+## Tanda 95 — cambios del 2026-12-25 (Texto propio de la promoción de chequeos de año nuevo)  📨 ENVIADA 25/12/2026
 
 - [ ] https://www.clinicahispanamangum.com/promociones  — cambiada 2026-12-25
 - [ ] https://www.clinicahispanamangum.com/en/promociones  — cambiada 2026-12-25
 - [ ] https://www.clinicahispanamangum.com/  — cambiada 2026-12-25
 - [ ] https://www.clinicahispanamangum.com/en  — cambiada 2026-12-25
-
-## Tanda 96 — cambios del 2026-12-25 (FAQ de portada y ginecología con redacción propia)
-
 - [ ] https://www.clinicahispanamangum.com/services/ginecologia  — cambiada 2026-12-25
 - [ ] https://www.clinicahispanamangum.com/en/services/ginecologia  — cambiada 2026-12-25
-
-## Tanda 97 — cambios del 2026-12-24 (títulos y metas propios, FAQ de portada y textos por orden de Randy)
-
 - [ ] https://www.clinicahispanamangum.com/blog/medicos-autorizados-uscis-houston-civil-surgeon  — cambiada 2026-12-24
 - [ ] https://www.clinicahispanamangum.com/blog/laboratorio-clinico-houston-analisis-sangre  — cambiada 2026-12-24
 - [ ] https://www.clinicahispanamangum.com/en/blog/vitamina-b12-beneficios-inyecciones-houston  — cambiada 2026-12-24
 - [ ] https://www.clinicahispanamangum.com/services/electrocardiograma  — cambiada 2026-12-24
+
+## Tanda 97 — cambios del 2026-12-24 (títulos y metas propios, FAQ de portada y textos por orden de Randy)
+
 - [ ] https://www.clinicahispanamangum.com/en/blog/medicos-autorizados-uscis-houston-civil-surgeon  — cambiada 2026-12-24
 - [ ] https://www.clinicahispanamangum.com/services/drenaje-abscesos  — cambiada 2026-12-24
 - [ ] https://www.clinicahispanamangum.com/blog/vitamina-b12-beneficios-inyecciones-houston  — cambiada 2026-12-24
