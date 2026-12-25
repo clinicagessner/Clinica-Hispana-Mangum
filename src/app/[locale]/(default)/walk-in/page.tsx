@@ -20,90 +20,132 @@ import type { Locale } from "@/types";
 
 // COPY local bilingüe (sin message keys), propio de esta landing.
 const COPY = {
-  es: {
-    metaTitle: "Clínica Sin Cita en Houston · Abierto Domingos 9 AM–9 PM",
-    metaDescription:
-      "Clínica hispana abierta hoy, sin cita y sin seguro. Te atendemos en español el mismo día, de lunes a domingo de 9 AM a 9 PM, en Houston, TX.",
-    eyebrow: "Atención sin cita previa",
-    title: "Te atendemos hoy, sin cita y en español",
-    subtitle:
-      "No necesitas agendar. Llega a Clínica Hispana Mangum cuando lo necesites: te recibimos sin necesidad de seguro, todos los días de 9 AM a 9 PM.",
-    call: "Llamar ahora",
-    directions: "Cómo llegar",
-    benefitsTitle: "Por qué venir sin cita",
-    benefits: [
-      { title: "Sin cita previa", body: "Llega cuando puedas; te atendemos el mismo día." },
-      { title: "Sin necesidad de seguro", body: "Precios accesibles y transparentes para todos." },
-      { title: "100% en español", body: "Un equipo que te escucha y te explica en tu idioma." },
-      { title: "Todos los días", body: "Abierto de lunes a domingo, de 9 AM a 9 PM." },
-    ],
-    stepsTitle: "Cómo funciona",
-    steps: [
-      { n: "1", title: "Llega o llama", body: "Ven directamente o llámanos para avisar que vas en camino." },
-      { n: "2", title: "Te evaluamos", body: "Nuestro equipo médico te atiende en español el mismo día." },
-      { n: "3", title: "Recibes tu plan", body: "Diagnóstico, tratamiento y los siguientes pasos, claros." },
-    ],
-    faqTitle: "Preguntas frecuentes",
-    faqs: [
+  "es": {
+    "metaTitle": "Clínica Sin Cita en Houston · Abierto Domingos 9 AM–9 PM",
+    "metaDescription": "Clínica hispana abierta hoy, sin cita y sin seguro. Te atendemos en español el mismo día, de lunes a domingo de 9 AM a 9 PM, en Houston, TX.",
+    "eyebrow": "Noroeste de Houston · walk-in",
+    "title": "¿Necesitas un doctor hoy? En Mangum Rd no pedimos cita",
+    "subtitle": "Clínica Hispana Mangum atiende por llegada de lunes a domingo de 9 AM a 9 PM. Vienes, te registras y un médico te ve ese mismo día; si no tienes seguro, igual te atendemos.",
+    "call": "Llamar ahora",
+    "directions": "Cómo llegar",
+    "benefitsTitle": "Pensado para quien no puede esperar",
+    "benefits": [
       {
-        question: "¿De verdad no necesito cita?",
-        answer: "Correcto. Puedes llegar sin cita de lunes a domingo de 9 AM a 9 PM.",
+        "title": "Cero agenda",
+        "body": "Olvídate de buscar un hueco la próxima semana."
       },
       {
-        question: "¿Atienden si no tengo seguro?",
-        answer: "Sí, atendemos sin necesidad de seguro, con precios accesibles.",
+        "title": "Sin póliza",
+        "body": "Pagas tu visita y listo."
       },
       {
-        question: "¿Qué servicios puedo recibir sin cita?",
-        answer:
-          "Consultas de medicina familiar, laboratorio, exámenes, tratamiento de infecciones y más.",
+        "title": "En tu idioma",
+        "body": "Preguntas y respuestas en español."
       },
+      {
+        "title": "Mañana, tarde y noche",
+        "body": "Lunes a domingo de 9 AM a 9 PM."
+      }
     ],
-    finalTitle: "Estamos abiertos. Ven cuando nos necesites.",
-    finalBody: "2912 Mangum Rd Ste. A, Houston, TX 77092",
+    "stepsTitle": "Qué pasa cuando llegas",
+    "steps": [
+      {
+        "n": "1",
+        "title": "Te registras",
+        "body": "Nombre, motivo de la visita y signos vitales."
+      },
+      {
+        "n": "2",
+        "title": "Te atiende el médico",
+        "body": "Revisión, diagnóstico y, si se requiere, laboratorio en la misma clínica."
+      },
+      {
+        "n": "3",
+        "title": "Sales con respuestas",
+        "body": "Sabes qué tienes, qué tomar y cuándo volver."
+      }
+    ],
+    "faqTitle": "Preguntas frecuentes",
+    "faqs": [
+      {
+        "question": "¿Hay que reservar para que me vean hoy?",
+        "answer": "No. Basta con llegar de lunes a domingo de 9 AM a 9 PM."
+      },
+      {
+        "question": "¿Y si no tengo cobertura médica?",
+        "answer": "No es requisito. Te atendemos igual."
+      },
+      {
+        "question": "¿Qué problemas ven sin cita?",
+        "answer": "Fiebre, tos, dolor de garganta, infecciones urinarias, exámenes para trabajo o escuela y análisis de sangre, entre otros."
+      }
+    ],
+    "finalTitle": "Hoy mismo, en Mangum Rd.",
+    "finalBody": "2912 Mangum Rd Ste. A, Houston, TX 77092"
   },
-  en: {
-    metaTitle: "Walk-in Clinic in Houston · Open Sundays 9 AM–9 PM",
-    metaDescription:
-      "Hispanic clinic open today, no appointment and no insurance needed. Same-day care in Spanish, Monday to Sunday 9 AM to 9 PM, in Houston, TX.",
-    eyebrow: "Walk-ins welcome",
-    title: "We see you today—no appointment, in Spanish",
-    subtitle:
-      "No need to schedule. Come to Clínica Hispana Mangum whenever you need: we see you with no insurance needed, every day from 9 AM to 9 PM.",
-    call: "Call now",
-    directions: "Get directions",
-    benefitsTitle: "Why walk in",
-    benefits: [
-      { title: "No appointment", body: "Come when you can; we see you the same day." },
-      { title: "No insurance needed", body: "Affordable, transparent pricing for everyone." },
-      { title: "100% in Spanish", body: "A team that listens and explains in your language." },
-      { title: "Every day", body: "Open Monday to Sunday, 9 AM to 9 PM." },
-    ],
-    stepsTitle: "How it works",
-    steps: [
-      { n: "1", title: "Walk in or call", body: "Come directly or call to let us know you're on the way." },
-      { n: "2", title: "We evaluate you", body: "Our medical team sees you in Spanish the same day." },
-      { n: "3", title: "Get your plan", body: "Clear diagnosis, treatment and next steps." },
-    ],
-    faqTitle: "Frequently asked questions",
-    faqs: [
+  "en": {
+    "metaTitle": "Walk-in Clinic in Houston · Open Sundays 9 AM–9 PM",
+    "metaDescription": "Hispanic clinic open today, no appointment and no insurance needed. Same-day care in Spanish, Monday to Sunday 9 AM to 9 PM, in Houston, TX.",
+    "eyebrow": "Northwest Houston · walk-in",
+    "title": "Need a doctor today? No appointments on Mangum Rd",
+    "subtitle": "Clínica Hispana Mangum works on arrival Monday to Sunday from 9 AM to 9 PM. You come, register and a physician sees you that same day; without insurance, we still see you.",
+    "call": "Call now",
+    "directions": "Get directions",
+    "benefitsTitle": "Built for people who can't wait",
+    "benefits": [
       {
-        question: "Do I really not need an appointment?",
-        answer: "Correct. You can walk in Monday to Sunday from 9 AM to 9 PM.",
+        "title": "Zero scheduling",
+        "body": "Forget hunting for an opening next week."
       },
       {
-        question: "Do you see patients without insurance?",
-        answer: "Yes, we see patients with no insurance needed, with affordable pricing.",
+        "title": "No policy",
+        "body": "You pay for your visit and that's it."
       },
       {
-        question: "Which services can I get as a walk-in?",
-        answer:
-          "Family medicine visits, lab work, exams, infection treatment and more.",
+        "title": "In your language",
+        "body": "Questions and answers in Spanish."
       },
+      {
+        "title": "Morning, afternoon, evening",
+        "body": "Monday to Sunday from 9 AM to 9 PM."
+      }
     ],
-    finalTitle: "We're open. Come whenever you need us.",
-    finalBody: "2912 Mangum Rd Ste. A, Houston, TX 77092",
-  },
+    "stepsTitle": "What happens when you arrive",
+    "steps": [
+      {
+        "n": "1",
+        "title": "You register",
+        "body": "Name, reason for the visit and vital signs."
+      },
+      {
+        "n": "2",
+        "title": "The physician sees you",
+        "body": "Exam, diagnosis and, if required, lab work in the same clinic."
+      },
+      {
+        "n": "3",
+        "title": "You leave with answers",
+        "body": "You know what you have, what to take and when to return."
+      }
+    ],
+    "faqTitle": "Frequently asked questions",
+    "faqs": [
+      {
+        "question": "Must I book to be seen today?",
+        "answer": "No. Just arrive Monday to Sunday from 9 AM to 9 PM."
+      },
+      {
+        "question": "What if I have no medical coverage?",
+        "answer": "It isn't a requirement. We see you anyway."
+      },
+      {
+        "question": "Which problems do you see as walk-ins?",
+        "answer": "Fever, cough, sore throat, urinary infections, work or school exams and blood tests, among others."
+      }
+    ],
+    "finalTitle": "Today, on Mangum Rd.",
+    "finalBody": "2912 Mangum Rd Ste. A, Houston, TX 77092"
+  }
 } as const;
 
 const BENEFIT_ICONS = [DoorOpen, Wallet, HeartHandshake, Clock];
