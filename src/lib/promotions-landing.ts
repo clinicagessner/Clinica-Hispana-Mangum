@@ -33,7 +33,7 @@ const CONTENT: Record<Locale, PromotionsLandingContent> = {
     eyebrow: "Promociones del mes",
     title: "Promociones de la clínica",
     subtitle:
-      "Ofertas en exámenes y servicios de salud, con atención 100% en español, sin cita previa y sin necesidad de seguro en Houston, TX. Llámanos para confirmar disponibilidad.",
+      "Estudios y consultas con precio de promoción en Mangum Rd, noroeste de Houston. Todo en español, sin cita y sin seguro; llama antes para confirmar que la oferta sigue disponible.",
     limitedTime: "Oferta por tiempo limitado",
     priceLabel: "Por solo",
     includesLabel: "Incluye",
@@ -47,22 +47,22 @@ const CONTENT: Record<Locale, PromotionsLandingContent> = {
       {
         question: "¿Hasta cuándo son válidas las promociones?",
         answer:
-          "Son por tiempo limitado. Llámanos para confirmar la promoción vigente y disponibilidad antes de tu visita.",
+          "Cada promoción dura un tiempo limitado. Antes de venir a Mangum Rd, llámanos y te decimos cuál está vigente y si hay disponibilidad.",
       },
       {
         question: "¿Necesito cita o seguro para aprovecharlas?",
         answer:
-          "No. Atendemos sin cita de lunes a domingo de 9 AM a 9 PM y sin necesidad de seguro.",
+          "Ninguno de los dos: recibimos pacientes sin cita todos los días, de 9 AM a 9 PM, tengan seguro o no.",
       },
       {
         question: "¿Cómo reservo una promoción?",
         answer:
-          "Llámanos, escríbenos por el formulario o visítanos sin cita. Te atendemos 100% en español.",
+          "Puedes venir directo y pedirla, llamar o mandarnos el formulario. En cualquier caso te atendemos 100% en español.",
       },
     ],
     finalTitle: "Aprovecha la promoción. Tu salud no espera.",
     finalBody:
-      "Llámanos o déjanos tus datos y te atendemos hoy mismo, en español.",
+      "Marca a la clínica o deja tus datos en el formulario: te atendemos hoy mismo y en español.",
   },
   en: {
     metaTitle: "Clinic promotions in Houston | Clínica Mangum",
@@ -72,7 +72,7 @@ const CONTENT: Record<Locale, PromotionsLandingContent> = {
     eyebrow: "This month's offers",
     title: "Clinic promotions",
     subtitle:
-      "Offers on exams and health services, with care 100% in Spanish, walk-ins welcome and no insurance needed in Houston, TX. Call us to confirm availability.",
+      "Tests and visits at promotional prices on Mangum Rd, northwest Houston. All in Spanish, no appointment and no insurance; call ahead to confirm the offer is still available.",
     limitedTime: "Limited-time offer",
     priceLabel: "For only",
     includesLabel: "Includes",
@@ -86,22 +86,22 @@ const CONTENT: Record<Locale, PromotionsLandingContent> = {
       {
         question: "How long are the promotions valid?",
         answer:
-          "They are for a limited time. Call us to confirm the current promotion and availability before your visit.",
+          "Each promotion lasts a limited time. Before coming to Mangum Rd, call us and we will tell you which one is running and whether there is availability.",
       },
       {
         question: "Do I need an appointment or insurance to use them?",
         answer:
-          "No. We welcome walk-ins Monday to Sunday from 9 AM to 9 PM and no insurance is needed.",
+          "Neither: we take walk-in patients every day, 9 AM to 9 PM, with or without insurance.",
       },
       {
         question: "How do I book a promotion?",
         answer:
-          "Call us, message us through the form or visit us without an appointment. We care for you 100% in Spanish.",
+          "You can come straight in and ask for it, call, or send us the form. Either way we see you 100% in Spanish.",
       },
     ],
     finalTitle: "Take advantage of the offer. Your health can't wait.",
     finalBody:
-      "Call us or leave your details and we'll see you today, in Spanish.",
+      "Call the clinic or leave your details in the form: we will see you today, in Spanish.",
   },
 };
 
