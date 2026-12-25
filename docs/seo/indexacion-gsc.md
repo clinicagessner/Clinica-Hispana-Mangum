@@ -37,7 +37,7 @@ Español antes que inglés y, a igualdad, más impresiones primero. Las indexada
 - [ ] https://www.clinicahispanamangum.com/  — cambiada 2026-12-25
 - [ ] https://www.clinicahispanamangum.com/en  — cambiada 2026-12-25
 
-## Tanda 117
+## Tanda 126
 
 - [ ] https://www.clinicahispanamangum.com/services/examen-fisico-escolar  — cambiada 2026-12-25 · rastreada 2026-09-05 · indexada · pedida 2026-10-05 · 366 impr.
 - [ ] https://www.clinicahispanamangum.com/services/examen-heces  — cambiada 2026-12-25 · rastreada 2026-09-23 · indexada · 89 impr.
@@ -50,7 +50,7 @@ Español antes que inglés y, a igualdad, más impresiones primero. Las indexada
 - [ ] https://www.clinicahispanamangum.com/services/condiciones-cronicas  — cambiada 2026-12-25 · rastreada 2026-09-11 · indexada · pedida 2026-10-05 · 26 impr.
 - [ ] https://www.clinicahispanamangum.com/services/examen-dot  — cambiada 2026-12-25 · rastreada 2026-07-05 · indexada · pedida 2026-12-11 · 23 impr.
 
-## Tanda 118
+## Tanda 127
 
 - [ ] https://www.clinicahispanamangum.com/services/examenes-sangre  — cambiada 2026-12-25 · rastreada 2026-06-23 · indexada · pedida 2026-12-03 · 16 impr.
 - [ ] https://www.clinicahispanamangum.com/services/enfermedades-transmision-sexual  — cambiada 2026-12-25 · rastreada 2026-07-02 · indexada · pedida 2026-10-06 · 8 impr.
@@ -63,7 +63,7 @@ Español antes que inglés y, a igualdad, más impresiones primero. Las indexada
 - [ ] https://www.clinicahispanamangum.com/services/anticonceptivos  — cambiada 2026-12-25 · desconocida · pedida 2026-10-25 · 0 impr.
 - [ ] https://www.clinicahispanamangum.com/services/cirugias-menores  — cambiada 2026-12-25 · rastreada 2026-08-26 · indexada · pedida 2026-10-11 · 0 impr.
 
-## Tanda 119
+## Tanda 128
 
 - [ ] https://www.clinicahispanamangum.com/services/curacion-heridas  — cambiada 2026-12-25 · rastreada 2026-08-22 · indexada · pedida 2026-10-11 · 0 impr.
 - [ ] https://www.clinicahispanamangum.com/services/prueba-tuberculosis  — cambiada 2026-12-25 · rastreada 2026-08-26 · indexada · pedida 2026-10-11 · 0 impr.
@@ -76,7 +76,7 @@ Español antes que inglés y, a igualdad, más impresiones primero. Las indexada
 - [ ] https://www.clinicahispanamangum.com/en/blog/examen-dot-cdl-camioneros-houston  — cambiada 2026-09-16 · rastreada 2026-07-02 · indexada · 11 impr.
 - [ ] https://www.clinicahispanamangum.com/en/services/prueba-tuberculosis  — cambiada 2026-12-25 · rastreada 2026-09-17 · indexada · 9 impr.
 
-## Tanda 120
+## Tanda 129
 
 - [ ] https://www.clinicahispanamangum.com/en/services/cirugias-menores  — cambiada 2026-12-25 · rastreada 2026-09-26 · indexada · 8 impr.
 - [ ] https://www.clinicahispanamangum.com/en/services/salud-hombre  — cambiada 2026-12-25 · rastreada 2026-06-19 · indexada · pedida 2026-11-04 · 8 impr.
@@ -89,7 +89,7 @@ Español antes que inglés y, a igualdad, más impresiones primero. Las indexada
 - [ ] https://www.clinicahispanamangum.com/en/services/extraccion-implantes  — cambiada 2026-12-25 · rastreada 2026-08-26 · indexada · 4 impr.
 - [ ] https://www.clinicahispanamangum.com/en/blog  — cambiada 2026-12-24 · rastreada 2026-09-25 · indexada · 2 impr.
 
-## Tanda 121
+## Tanda 130
 
 - [ ] https://www.clinicahispanamangum.com/en/blog/control-diabetes-houston-guia-pacientes  — cambiada 2026-09-16 · rastreada 2026-07-08 · indexada · 2 impr.
 - [ ] https://www.clinicahispanamangum.com/en/services/vacunas  — cambiada 2026-12-25 · rastreada 2026-06-19 · indexada · 2 impr.
@@ -102,7 +102,7 @@ Español antes que inglés y, a igualdad, más impresiones primero. Las indexada
 - [ ] https://www.clinicahispanamangum.com/en/services/drenaje-abscesos  — cambiada 2026-12-25 · descubierta sin indexar · pedida 2026-09-25 · 0 impr.
 - [ ] https://www.clinicahispanamangum.com/en/services/enfermedades-respiratorias  — cambiada 2026-12-25 · rastreada 2026-07-10 · indexada · 0 impr.
 
-## Tanda 122
+## Tanda 131
 
 - [ ] https://www.clinicahispanamangum.com/en/services/examen-heces  — cambiada 2026-12-25 · descubierta sin indexar · pedida 2026-09-25 · 0 impr.
 - [ ] https://www.clinicahispanamangum.com/en/services/examenes-sangre  — cambiada 2026-12-25 · rastreada 2026-08-29 · indexada · pedida 2026-12-03 · 0 impr.
@@ -115,7 +115,7 @@ Español antes que inglés y, a igualdad, más impresiones primero. Las indexada
 - [ ] https://www.clinicahispanamangum.com/blog/diabetes-tipo-2-jovenes-adolescentes-senales-prueba  — cambiada 2026-12-03 · sin datos de inspección · pedida 2026-12-03 · 0 impr.
 - [ ] https://www.clinicahispanamangum.com/blog/infeccion-urinaria-hombre-por-que-revisar  — cambiada 2026-11-26 · sin datos de inspección · pedida 2026-11-26 · 0 impr.
 
-## Tanda 123
+## Tanda 132
 
 - [ ] https://www.clinicahispanamangum.com/blog/piernas-hinchadas-falta-de-aire-corazon  — cambiada 2026-10-29 · sin datos de inspección · pedida 2026-10-30 · 0 impr.
 - [ ] https://www.clinicahispanamangum.com/blog/quistes-ovarios-ovario-poliquistico-ultrasonido  — cambiada 2026-11-13 · sin datos de inspección · pedida 2026-11-14 · 0 impr.
@@ -128,7 +128,7 @@ Español antes que inglés y, a igualdad, más impresiones primero. Las indexada
 - [ ] https://www.clinicahispanamangum.com/en/blog/implante-anticonceptivo-brazo-cuando-quitarlo-retiro  — cambiada 2026-11-19 · sin datos de inspección · pedida 2026-11-19 · 0 impr.
 - [ ] https://www.clinicahispanamangum.com/en/blog/infeccion-urinaria-hombre-por-que-revisar  — cambiada 2026-11-26 · sin datos de inspección · pedida 2026-11-26 · 0 impr.
 
-## Tanda 124
+## Tanda 133
 
 - [ ] https://www.clinicahispanamangum.com/en/blog/piernas-hinchadas-falta-de-aire-corazon  — cambiada 2026-10-29 · sin datos de inspección · pedida 2026-10-30 · 0 impr.
 - [ ] https://www.clinicahispanamangum.com/en/blog/quistes-ovarios-ovario-poliquistico-ultrasonido  — cambiada 2026-11-13 · sin datos de inspección · pedida 2026-11-14 · 0 impr.
