@@ -6,25 +6,12 @@ poner `✅ PEDIDA dd/mm/aaaa` en su encabezado. Límite: 10 peticiones al día p
 Propiedad: `https://www.clinicahispanamangum.com/`, cuenta **clinicahispanamangum@gmail.com**.
 
 <!-- tandas:auto -->
-**Estado (actualizado 2026-12-25; URL Inspection API, datos ANTIGUOS del 2026-12-21: antiguos (2026-12-21): --sin-fetch):** 97 de 114 URLs del sitemap indexadas · 17 sin indexar (9 rastreada sin indexar · 3 descubierta sin indexar · 3 desconocida · 2 sin datos).
+**Estado (actualizado 2026-12-25; URL Inspection API, datos ANTIGUOS del 2026-09-30: antiguos (2026-09-30): --sin-fetch):** 82 de 114 URLs del sitemap indexadas · 32 sin indexar (24 sin datos · 4 desconocida · 4 descubierta sin indexar).
 
-**Orden** (`playbook/toolkit/indexacion-tandas.py`): primero las 53 páginas cambiadas en git después del último rastreo de Google y no pedidas desde el cambio; después las 0 no indexadas no pedidas en los últimos 14 días.
+**Orden** (`playbook/toolkit/indexacion-tandas.py`): primero las 56 páginas cambiadas en git después del último rastreo de Google y no pedidas desde el cambio; después las 19 no indexadas no pedidas en los últimos 14 días.
 Español antes que inglés y, a igualdad, más impresiones primero. Las indexadas sin cambios no entran; las tandas fijas (`📨 ENVIADA`, "cambios del …") van primero tal cual y las `✅ PEDIDA` pasan al historial.
-2 no indexadas pedidas hace menos de 14 días quedan fuera hasta que se cumpla el plazo (la primera vuelve el 2027-01-07).
+5 no indexadas pedidas hace menos de 14 días quedan fuera hasta que se cumpla el plazo (la primera vuelve el 2026-12-30).
 <!-- /tandas:auto -->
-
-## Tanda 95 — cambios del 2026-12-25 (Texto propio de la promoción de chequeos de año nuevo)  📨 ENVIADA 25/12/2026  ✅ PEDIDA 25/12/2026
-
-- [x] https://www.clinicahispanamangum.com/promociones  — cambiada 2026-12-25
-- [x] https://www.clinicahispanamangum.com/en/promociones  — cambiada 2026-12-25
-- [x] https://www.clinicahispanamangum.com/  — cambiada 2026-12-25
-- [x] https://www.clinicahispanamangum.com/en  — cambiada 2026-12-25
-- [x] https://www.clinicahispanamangum.com/services/ginecologia  — cambiada 2026-12-25
-- [x] https://www.clinicahispanamangum.com/en/services/ginecologia  — cambiada 2026-12-25
-- [x] https://www.clinicahispanamangum.com/blog/medicos-autorizados-uscis-houston-civil-surgeon  — cambiada 2026-12-24
-- [x] https://www.clinicahispanamangum.com/blog/laboratorio-clinico-houston-analisis-sangre  — cambiada 2026-12-24
-- [x] https://www.clinicahispanamangum.com/en/blog/vitamina-b12-beneficios-inyecciones-houston  — cambiada 2026-12-24
-- [x] https://www.clinicahispanamangum.com/services/electrocardiograma  — cambiada 2026-12-24
 
 ## Tanda 97 — cambios del 2026-12-24 (títulos y metas propios, FAQ de portada y textos por orden de Randy)
 
@@ -43,76 +30,111 @@ Español antes que inglés y, a igualdad, más impresiones primero. Las indexada
 - [ ] https://www.clinicahispanamangum.com/en/services  — cambiada 2026-12-25
 - [ ] https://www.clinicahispanamangum.com/services/sueros-vitaminados  — cambiada 2026-12-25
 
-## Tanda 101
+## Tanda 107 — cambios del 2026-12-25 (texto propio en cada promoción)
 
-- [ ] https://www.clinicahispanamangum.com/services/examen-fisico-escolar  — cambiada 2026-12-25 · rastreada 2026-12-05 · indexada · pedida 2026-10-05 · 310 impr.
-- [ ] https://www.clinicahispanamangum.com/services/examen-heces  — cambiada 2026-12-25 · rastreada 2026-12-16 · indexada · 146 impr.
-- [ ] https://www.clinicahispanamangum.com/services/salud-hombre  — cambiada 2026-12-25 · rastreada 2026-12-03 · indexada · pedida 2026-11-03 · 91 impr.
-- [ ] https://www.clinicahispanamangum.com/services/examen-dot  — cambiada 2026-12-25 · rastreada 2026-12-02 · indexada · pedida 2026-12-11 · 80 impr.
-- [ ] https://www.clinicahispanamangum.com/services/infecciones-urinarias  — cambiada 2026-12-25 · rastreada 2026-12-20 · indexada · pedida 2026-10-05 · 68 impr.
-- [ ] https://www.clinicahispanamangum.com/services/prueba-strep  — cambiada 2026-12-25 · rastreada 2026-12-05 · indexada · 65 impr.
-- [ ] https://www.clinicahispanamangum.com/services/tiroides  — cambiada 2026-12-25 · rastreada 2026-11-18 · indexada · pedida 2026-11-28 · 59 impr.
-- [ ] https://www.clinicahispanamangum.com/services/enfermedades-respiratorias  — cambiada 2026-12-25 · rastreada 2026-12-03 · indexada · pedida 2026-10-05 · 52 impr.
-- [ ] https://www.clinicahispanamangum.com/services/prueba-tuberculosis  — cambiada 2026-12-25 · rastreada 2026-12-05 · indexada · pedida 2026-10-11 · 41 impr.
-- [ ] https://www.clinicahispanamangum.com/services/examenes-sangre  — cambiada 2026-12-25 · rastreada 2026-12-21 · indexada · pedida 2026-12-03 · 37 impr.
+- [ ] https://www.clinicahispanamangum.com/promociones  — cambiada 2026-12-25
+- [ ] https://www.clinicahispanamangum.com/en/promociones  — cambiada 2026-12-25
+- [ ] https://www.clinicahispanamangum.com/  — cambiada 2026-12-25
+- [ ] https://www.clinicahispanamangum.com/en  — cambiada 2026-12-25
 
-## Tanda 102
+## Tanda 108
 
-- [ ] https://www.clinicahispanamangum.com/services/curacion-heridas  — cambiada 2026-12-25 · rastreada 2026-12-02 · indexada · pedida 2026-10-11 · 33 impr.
-- [ ] https://www.clinicahispanamangum.com/services/alergias  — cambiada 2026-12-25 · rastreada 2026-11-23 · indexada · pedida 2026-11-15 · 32 impr.
-- [ ] https://www.clinicahispanamangum.com/services/enfermedades-transmision-sexual  — cambiada 2026-12-25 · rastreada 2026-12-05 · indexada · pedida 2026-10-06 · 30 impr.
-- [ ] https://www.clinicahispanamangum.com/services/prueba-embarazo  — cambiada 2026-12-25 · rastreada 2026-12-03 · indexada · pedida 2026-10-25 · 20 impr.
-- [ ] https://www.clinicahispanamangum.com/services/condiciones-cronicas  — cambiada 2026-12-25 · rastreada 2026-12-05 · indexada · pedida 2026-10-05 · 16 impr.
-- [ ] https://www.clinicahispanamangum.com/services/suturas-heridas  — cambiada 2026-12-25 · rastreada 2026-08-27 · indexada · pedida 2026-10-06 · 13 impr.
-- [ ] https://www.clinicahispanamangum.com/blog  — cambiada 2026-12-24 · rastreada 2026-12-03 · indexada · 12 impr.
-- [ ] https://www.clinicahispanamangum.com/services/unas-encarnadas  — cambiada 2026-12-25 · rastreada 2026-12-05 · indexada · pedida 2026-11-15 · 12 impr.
-- [ ] https://www.clinicahispanamangum.com/services/examen-alcohol-drogas  — cambiada 2026-12-25 · rastreada 2026-08-27 · indexada · pedida 2026-10-11 · 7 impr.
-- [ ] https://www.clinicahispanamangum.com/services/examenes-inmigracion  — cambiada 2026-12-25 · rastreada 2026-07-09 · rastreada sin indexar · pedida 2026-11-28 · 4 impr.
+- [ ] https://www.clinicahispanamangum.com/services/examen-fisico-escolar  — cambiada 2026-12-25 · rastreada 2026-09-05 · indexada · pedida 2026-10-05 · 366 impr.
+- [ ] https://www.clinicahispanamangum.com/services/examen-heces  — cambiada 2026-12-25 · rastreada 2026-09-23 · indexada · 89 impr.
+- [ ] https://www.clinicahispanamangum.com/blog  — cambiada 2026-12-24 · rastreada 2026-09-25 · indexada · 87 impr.
+- [ ] https://www.clinicahispanamangum.com/services/tiroides  — cambiada 2026-12-25 · rastreada 2026-09-25 · indexada · pedida 2026-11-28 · 40 impr.
+- [ ] https://www.clinicahispanamangum.com/services/enfermedades-respiratorias  — cambiada 2026-12-25 · rastreada 2026-09-11 · indexada · pedida 2026-10-05 · 36 impr.
+- [ ] https://www.clinicahispanamangum.com/services/infecciones-urinarias  — cambiada 2026-12-25 · rastreada 2026-08-31 · indexada · pedida 2026-10-05 · 29 impr.
+- [ ] https://www.clinicahispanamangum.com/services/salud-hombre  — cambiada 2026-12-25 · rastreada 2026-09-22 · indexada · pedida 2026-11-03 · 29 impr.
+- [ ] https://www.clinicahispanamangum.com/services/alergias  — cambiada 2026-12-25 · rastreada 2026-09-14 · indexada · pedida 2026-11-15 · 27 impr.
+- [ ] https://www.clinicahispanamangum.com/services/condiciones-cronicas  — cambiada 2026-12-25 · rastreada 2026-09-11 · indexada · pedida 2026-10-05 · 26 impr.
+- [ ] https://www.clinicahispanamangum.com/services/examen-dot  — cambiada 2026-12-25 · rastreada 2026-07-05 · indexada · pedida 2026-12-11 · 23 impr.
 
-## Tanda 103
+## Tanda 109
 
-- [ ] https://www.clinicahispanamangum.com/services/farmacia  — cambiada 2026-12-25 · rastreada 2026-07-02 · rastreada sin indexar · pedida 2026-11-15 · 4 impr.
-- [ ] https://www.clinicahispanamangum.com/services/cirugias-menores  — cambiada 2026-12-25 · rastreada 2026-12-10 · indexada · pedida 2026-10-11 · 3 impr.
-- [ ] https://www.clinicahispanamangum.com/services/anticonceptivos  — cambiada 2026-12-25 · descubierta sin indexar · pedida 2026-10-25 · 0 impr.
+- [ ] https://www.clinicahispanamangum.com/services/examenes-sangre  — cambiada 2026-12-25 · rastreada 2026-06-23 · indexada · pedida 2026-12-03 · 16 impr.
+- [ ] https://www.clinicahispanamangum.com/services/enfermedades-transmision-sexual  — cambiada 2026-12-25 · rastreada 2026-07-02 · indexada · pedida 2026-10-06 · 8 impr.
+- [ ] https://www.clinicahispanamangum.com/services/prueba-strep  — cambiada 2026-12-25 · rastreada 2026-09-27 · indexada · 7 impr.
+- [ ] https://www.clinicahispanamangum.com/services/prueba-embarazo  — cambiada 2026-12-25 · rastreada 2026-08-25 · indexada · pedida 2026-10-25 · 4 impr.
+- [ ] https://www.clinicahispanamangum.com/services/examen-alcohol-drogas  — cambiada 2026-12-25 · rastreada 2026-08-27 · indexada · pedida 2026-10-11 · 2 impr.
+- [ ] https://www.clinicahispanamangum.com/services/examenes-inmigracion  — cambiada 2026-12-25 · rastreada 2026-07-02 · indexada · pedida 2026-11-28 · 1 impr.
+- [ ] https://www.clinicahispanamangum.com/services/farmacia  — cambiada 2026-12-25 · rastreada 2026-07-02 · indexada · pedida 2026-11-15 · 1 impr.
+- [ ] https://www.clinicahispanamangum.com/services/suturas-heridas  — cambiada 2026-12-25 · rastreada 2026-08-27 · indexada · pedida 2026-10-06 · 1 impr.
+- [ ] https://www.clinicahispanamangum.com/services/anticonceptivos  — cambiada 2026-12-25 · desconocida · pedida 2026-10-25 · 0 impr.
+- [ ] https://www.clinicahispanamangum.com/services/cirugias-menores  — cambiada 2026-12-25 · rastreada 2026-08-26 · indexada · pedida 2026-10-11 · 0 impr.
+
+## Tanda 110
+
+- [ ] https://www.clinicahispanamangum.com/services/curacion-heridas  — cambiada 2026-12-25 · rastreada 2026-08-22 · indexada · pedida 2026-10-11 · 0 impr.
+- [ ] https://www.clinicahispanamangum.com/services/prueba-tuberculosis  — cambiada 2026-12-25 · rastreada 2026-08-26 · indexada · pedida 2026-10-11 · 0 impr.
+- [ ] https://www.clinicahispanamangum.com/services/unas-encarnadas  — cambiada 2026-12-25 · rastreada 2026-08-20 · indexada · pedida 2026-11-15 · 0 impr.
 - [ ] https://www.clinicahispanamangum.com/services/vacunas  — cambiada 2026-12-25 · desconocida · pedida 2026-09-25 · 0 impr.
-- [ ] https://www.clinicahispanamangum.com/en/services/condiciones-cronicas  — cambiada 2026-12-25 · rastreada 2026-12-19 · indexada · 41 impr.
-- [ ] https://www.clinicahispanamangum.com/en/services/examenes-inmigracion  — cambiada 2026-12-25 · rastreada 2026-07-02 · rastreada sin indexar · pedida 2026-11-28 · 18 impr.
-- [ ] https://www.clinicahispanamangum.com/en/blog/atencion-medica-sin-seguro-houston  — cambiada 2026-09-17 · rastreada 2026-09-15 · indexada · 14 impr.
-- [ ] https://www.clinicahispanamangum.com/en/services/examen-fisico-escolar  — cambiada 2026-12-25 · rastreada 2026-12-19 · indexada · 11 impr.
-- [ ] https://www.clinicahispanamangum.com/en/services/ultrasonido  — cambiada 2026-12-25 · rastreada 2026-11-25 · indexada · pedida 2026-11-14 · 9 impr.
-- [ ] https://www.clinicahispanamangum.com/en/services/farmacia  — cambiada 2026-12-25 · rastreada 2026-07-10 · rastreada sin indexar · pedida 2026-11-15 · 7 impr.
+- [ ] https://www.clinicahispanamangum.com/en/services/examenes-inmigracion  — cambiada 2026-12-25 · rastreada 2026-07-02 · indexada · pedida 2026-11-28 · 100 impr.
+- [ ] https://www.clinicahispanamangum.com/en/blog/bienvenidos-clinica-hispana-mangum  — cambiada 2026-09-16 · rastreada 2026-09-09 · indexada · 90 impr.
+- [ ] https://www.clinicahispanamangum.com/en/blog/atencion-medica-sin-seguro-houston  — cambiada 2026-09-16 · rastreada 2026-09-15 · indexada · 51 impr.
+- [ ] https://www.clinicahispanamangum.com/en/services/examen-fisico-escolar  — cambiada 2026-12-25 · rastreada 2026-08-01 · indexada · 15 impr.
+- [ ] https://www.clinicahispanamangum.com/en/blog/examen-dot-cdl-camioneros-houston  — cambiada 2026-09-16 · rastreada 2026-07-02 · indexada · 11 impr.
+- [ ] https://www.clinicahispanamangum.com/en/services/prueba-tuberculosis  — cambiada 2026-12-25 · rastreada 2026-09-17 · indexada · 9 impr.
 
-## Tanda 104
+## Tanda 111
 
-- [ ] https://www.clinicahispanamangum.com/en/services/unas-encarnadas  — cambiada 2026-12-25 · rastreada 2026-08-27 · indexada · pedida 2026-11-15 · 7 impr.
-- [ ] https://www.clinicahispanamangum.com/en/services/prueba-tuberculosis  — cambiada 2026-12-25 · rastreada 2026-10-29 · indexada · 6 impr.
-- [ ] https://www.clinicahispanamangum.com/en/services/examen-dot  — cambiada 2026-12-25 · rastreada 2026-10-30 · indexada · pedida 2026-12-11 · 5 impr.
-- [ ] https://www.clinicahispanamangum.com/en/services/examen-alcohol-drogas  — cambiada 2026-12-25 · rastreada 2026-12-07 · indexada · 4 impr.
-- [ ] https://www.clinicahispanamangum.com/en/services/extraccion-implantes  — cambiada 2026-12-25 · rastreada 2026-11-19 · rastreada sin indexar · 4 impr.
-- [ ] https://www.clinicahispanamangum.com/en/services/prueba-embarazo  — cambiada 2026-12-25 · rastreada 2026-08-27 · indexada · pedida 2026-10-25 · 4 impr.
-- [ ] https://www.clinicahispanamangum.com/en/services/anticonceptivos  — cambiada 2026-12-25 · rastreada 2026-06-19 · rastreada sin indexar · pedida 2026-10-26 · 3 impr.
-- [ ] https://www.clinicahispanamangum.com/en/services/examenes-sangre  — cambiada 2026-12-25 · rastreada 2026-11-21 · indexada · pedida 2026-12-03 · 3 impr.
+- [ ] https://www.clinicahispanamangum.com/en/services/cirugias-menores  — cambiada 2026-12-25 · rastreada 2026-09-26 · indexada · 8 impr.
+- [ ] https://www.clinicahispanamangum.com/en/services/salud-hombre  — cambiada 2026-12-25 · rastreada 2026-06-19 · indexada · pedida 2026-11-04 · 8 impr.
+- [ ] https://www.clinicahispanamangum.com/en/services/infecciones-urinarias  — cambiada 2026-12-25 · rastreada 2026-07-02 · indexada · 7 impr.
+- [ ] https://www.clinicahispanamangum.com/en/services/anticonceptivos  — cambiada 2026-12-25 · rastreada 2026-06-19 · indexada · pedida 2026-10-26 · 6 impr.
+- [ ] https://www.clinicahispanamangum.com/en/services/farmacia  — cambiada 2026-12-25 · rastreada 2026-07-10 · indexada · pedida 2026-11-15 · 6 impr.
+- [ ] https://www.clinicahispanamangum.com/en/services/unas-encarnadas  — cambiada 2026-12-25 · rastreada 2026-08-27 · indexada · pedida 2026-11-15 · 6 impr.
+- [ ] https://www.clinicahispanamangum.com/en/services/examen-alcohol-drogas  — cambiada 2026-12-25 · rastreada 2026-09-17 · indexada · 4 impr.
+- [ ] https://www.clinicahispanamangum.com/en/services/examen-dot  — cambiada 2026-12-25 · rastreada 2026-07-02 · indexada · pedida 2026-12-11 · 4 impr.
+- [ ] https://www.clinicahispanamangum.com/en/services/extraccion-implantes  — cambiada 2026-12-25 · rastreada 2026-08-26 · indexada · 4 impr.
 - [ ] https://www.clinicahispanamangum.com/en/blog  — cambiada 2026-12-24 · rastreada 2026-09-25 · indexada · 2 impr.
-- [ ] https://www.clinicahispanamangum.com/en/services/cirugias-menores  — cambiada 2026-12-25 · rastreada 2026-11-14 · indexada · 2 impr.
 
-## Tanda 105
+## Tanda 112
 
-- [ ] https://www.clinicahispanamangum.com/en/services/enfermedades-transmision-sexual  — cambiada 2026-12-25 · rastreada 2026-11-25 · indexada · pedida 2026-11-14 · 2 impr.
-- [ ] https://www.clinicahispanamangum.com/en/services/curacion-heridas  — cambiada 2026-12-25 · rastreada 2026-10-25 · indexada · pedida 2026-09-25 · 1 impr.
-- [ ] https://www.clinicahispanamangum.com/en/services/infecciones-urinarias  — cambiada 2026-12-25 · rastreada 2026-12-06 · indexada · 1 impr.
-- [ ] https://www.clinicahispanamangum.com/en/services/prueba-strep  — cambiada 2026-12-25 · rastreada 2026-06-19 · rastreada sin indexar · 1 impr.
-- [ ] https://www.clinicahispanamangum.com/en/services/salud-hombre  — cambiada 2026-12-25 · rastreada 2026-06-19 · rastreada sin indexar · pedida 2026-11-04 · 1 impr.
-- [ ] https://www.clinicahispanamangum.com/en/services/suturas-heridas  — cambiada 2026-12-25 · rastreada 2026-11-13 · indexada · 1 impr.
-- [ ] https://www.clinicahispanamangum.com/en/services/vacunas  — cambiada 2026-12-25 · rastreada 2026-06-19 · rastreada sin indexar · 1 impr.
-- [ ] https://www.clinicahispanamangum.com/en/services/alergias  — cambiada 2026-12-25 · descubierta sin indexar · pedida 2026-11-15 · 0 impr.
-- [ ] https://www.clinicahispanamangum.com/en/services/drenaje-abscesos  — cambiada 2026-12-25 · desconocida · pedida 2026-09-25 · 0 impr.
-- [ ] https://www.clinicahispanamangum.com/en/services/enfermedades-respiratorias  — cambiada 2026-12-25 · rastreada 2026-11-27 · indexada · 0 impr.
+- [ ] https://www.clinicahispanamangum.com/en/blog/control-diabetes-houston-guia-pacientes  — cambiada 2026-09-16 · rastreada 2026-07-08 · indexada · 2 impr.
+- [ ] https://www.clinicahispanamangum.com/en/services/vacunas  — cambiada 2026-12-25 · rastreada 2026-06-19 · indexada · 2 impr.
+- [ ] https://www.clinicahispanamangum.com/en/services/enfermedades-transmision-sexual  — cambiada 2026-12-25 · rastreada 2026-07-03 · indexada · pedida 2026-11-14 · 1 impr.
+- [ ] https://www.clinicahispanamangum.com/en/services/prueba-embarazo  — cambiada 2026-12-25 · rastreada 2026-08-27 · indexada · pedida 2026-10-25 · 1 impr.
+- [ ] https://www.clinicahispanamangum.com/en/services/suturas-heridas  — cambiada 2026-12-25 · rastreada 2026-08-26 · indexada · 1 impr.
+- [ ] https://www.clinicahispanamangum.com/en/services/alergias  — cambiada 2026-12-25 · desconocida · pedida 2026-11-15 · 0 impr.
+- [ ] https://www.clinicahispanamangum.com/en/services/condiciones-cronicas  — cambiada 2026-12-25 · rastreada 2026-07-05 · indexada · 0 impr.
+- [ ] https://www.clinicahispanamangum.com/en/services/curacion-heridas  — cambiada 2026-12-25 · descubierta sin indexar · pedida 2026-09-25 · 0 impr.
+- [ ] https://www.clinicahispanamangum.com/en/services/drenaje-abscesos  — cambiada 2026-12-25 · descubierta sin indexar · pedida 2026-09-25 · 0 impr.
+- [ ] https://www.clinicahispanamangum.com/en/services/enfermedades-respiratorias  — cambiada 2026-12-25 · rastreada 2026-07-10 · indexada · 0 impr.
 
-## Tanda 106
+## Tanda 113
 
-- [ ] https://www.clinicahispanamangum.com/en/services/examen-heces  — cambiada 2026-12-25 · desconocida · pedida 2026-09-25 · 0 impr.
-- [ ] https://www.clinicahispanamangum.com/en/services/sueros-vitaminados  — cambiada 2026-12-25 · rastreada 2026-12-02 · indexada · pedida 2026-11-03 · 0 impr.
-- [ ] https://www.clinicahispanamangum.com/en/services/tiroides  — cambiada 2026-12-25 · descubierta sin indexar · pedida 2026-11-28 · 0 impr.
+- [ ] https://www.clinicahispanamangum.com/en/services/examen-heces  — cambiada 2026-12-25 · descubierta sin indexar · pedida 2026-09-25 · 0 impr.
+- [ ] https://www.clinicahispanamangum.com/en/services/examenes-sangre  — cambiada 2026-12-25 · rastreada 2026-08-29 · indexada · pedida 2026-12-03 · 0 impr.
+- [ ] https://www.clinicahispanamangum.com/en/services/prueba-strep  — cambiada 2026-12-25 · rastreada 2026-06-19 · indexada · 0 impr.
+- [ ] https://www.clinicahispanamangum.com/en/services/sueros-vitaminados  — cambiada 2026-12-25 · descubierta sin indexar · pedida 2026-11-03 · 0 impr.
+- [ ] https://www.clinicahispanamangum.com/en/services/tiroides  — cambiada 2026-12-25 · desconocida · pedida 2026-11-28 · 0 impr.
+- [ ] https://www.clinicahispanamangum.com/en/services/ultrasonido  — cambiada 2026-12-25 · rastreada 2026-07-06 · indexada · pedida 2026-11-14 · 0 impr.
+- [ ] https://www.clinicahispanamangum.com/blog/alergias-invierno-casa-polvo-moho-mascotas  — cambiada 2026-12-10 · sin datos de inspección · pedida 2026-12-10 · 0 impr.
+- [ ] https://www.clinicahispanamangum.com/blog/antibiotico-infeccion-urinaria-terminar-tratamiento  — cambiada 2026-10-23 · sin datos de inspección · pedida 2026-10-25 · 0 impr.
+- [ ] https://www.clinicahispanamangum.com/blog/diabetes-tipo-2-jovenes-adolescentes-senales-prueba  — cambiada 2026-12-03 · sin datos de inspección · pedida 2026-12-03 · 0 impr.
+- [ ] https://www.clinicahispanamangum.com/blog/infeccion-urinaria-hombre-por-que-revisar  — cambiada 2026-11-26 · sin datos de inspección · pedida 2026-11-26 · 0 impr.
+
+## Tanda 114
+
+- [ ] https://www.clinicahispanamangum.com/blog/piernas-hinchadas-falta-de-aire-corazon  — cambiada 2026-10-29 · sin datos de inspección · pedida 2026-10-30 · 0 impr.
+- [ ] https://www.clinicahispanamangum.com/blog/quistes-ovarios-ovario-poliquistico-ultrasonido  — cambiada 2026-11-13 · sin datos de inspección · pedida 2026-11-14 · 0 impr.
+- [ ] https://www.clinicahispanamangum.com/blog/raspones-cortadas-mordidas-ninos-tetanos  — cambiada 2026-11-05 · sin datos de inspección · pedida 2026-11-06 · 0 impr.
+- [ ] https://www.clinicahispanamangum.com/blog/sinusitis-o-gripe-dolor-cara-congestion  — cambiada 2026-10-27 · sin datos de inspección · pedida 2026-10-28 · 0 impr.
+- [ ] https://www.clinicahispanamangum.com/blog/una-encarnada-infectada-dolor-pus-cuidados  — cambiada 2026-11-12 · sin datos de inspección · pedida 2026-11-12 · 0 impr.
+- [ ] https://www.clinicahispanamangum.com/en/blog/alergias-invierno-casa-polvo-moho-mascotas  — cambiada 2026-12-10 · sin datos de inspección · pedida 2026-12-10 · 0 impr.
+- [ ] https://www.clinicahispanamangum.com/en/blog/antibiotico-infeccion-urinaria-terminar-tratamiento  — cambiada 2026-10-23 · sin datos de inspección · pedida 2026-10-26 · 0 impr.
+- [ ] https://www.clinicahispanamangum.com/en/blog/diabetes-tipo-2-jovenes-adolescentes-senales-prueba  — cambiada 2026-12-03 · sin datos de inspección · pedida 2026-12-03 · 0 impr.
+- [ ] https://www.clinicahispanamangum.com/en/blog/implante-anticonceptivo-brazo-cuando-quitarlo-retiro  — cambiada 2026-11-19 · sin datos de inspección · pedida 2026-11-19 · 0 impr.
+- [ ] https://www.clinicahispanamangum.com/en/blog/infeccion-urinaria-hombre-por-que-revisar  — cambiada 2026-11-26 · sin datos de inspección · pedida 2026-11-26 · 0 impr.
+
+## Tanda 115
+
+- [ ] https://www.clinicahispanamangum.com/en/blog/piernas-hinchadas-falta-de-aire-corazon  — cambiada 2026-10-29 · sin datos de inspección · pedida 2026-10-30 · 0 impr.
+- [ ] https://www.clinicahispanamangum.com/en/blog/quistes-ovarios-ovario-poliquistico-ultrasonido  — cambiada 2026-11-13 · sin datos de inspección · pedida 2026-11-14 · 0 impr.
+- [ ] https://www.clinicahispanamangum.com/en/blog/raspones-cortadas-mordidas-ninos-tetanos  — cambiada 2026-11-05 · sin datos de inspección · pedida 2026-11-06 · 0 impr.
+- [ ] https://www.clinicahispanamangum.com/en/blog/sinusitis-o-gripe-dolor-cara-congestion  — cambiada 2026-10-27 · sin datos de inspección · pedida 2026-10-28 · 0 impr.
+- [ ] https://www.clinicahispanamangum.com/en/blog/una-encarnada-infectada-dolor-pus-cuidados  — cambiada 2026-11-12 · sin datos de inspección · pedida 2026-11-12 · 0 impr.
 
 ## Historial (tandas pedidas)
 
@@ -361,3 +383,16 @@ Español antes que inglés y, a igualdad, más impresiones primero. Las indexada
 
 - [x] https://www.clinicahispanamangum.com/blog/vitamina-d-baja-quien-corre-riesgo-analisis-mangum  — cambiada 2026-12-24
 - [x] https://www.clinicahispanamangum.com/en/blog/vitamina-d-baja-quien-corre-riesgo-analisis-mangum  — cambiada 2026-12-24
+
+## Tanda 95 — cambios del 2026-12-25 (Texto propio de la promoción de chequeos de año nuevo)  📨 ENVIADA 25/12/2026  ✅ PEDIDA 25/12/2026
+
+- [x] https://www.clinicahispanamangum.com/promociones  — cambiada 2026-12-25
+- [x] https://www.clinicahispanamangum.com/en/promociones  — cambiada 2026-12-25
+- [x] https://www.clinicahispanamangum.com/  — cambiada 2026-12-25
+- [x] https://www.clinicahispanamangum.com/en  — cambiada 2026-12-25
+- [x] https://www.clinicahispanamangum.com/services/ginecologia  — cambiada 2026-12-25
+- [x] https://www.clinicahispanamangum.com/en/services/ginecologia  — cambiada 2026-12-25
+- [x] https://www.clinicahispanamangum.com/blog/medicos-autorizados-uscis-houston-civil-surgeon  — cambiada 2026-12-24
+- [x] https://www.clinicahispanamangum.com/blog/laboratorio-clinico-houston-analisis-sangre  — cambiada 2026-12-24
+- [x] https://www.clinicahispanamangum.com/en/blog/vitamina-b12-beneficios-inyecciones-houston  — cambiada 2026-12-24
+- [x] https://www.clinicahispanamangum.com/services/electrocardiograma  — cambiada 2026-12-24
