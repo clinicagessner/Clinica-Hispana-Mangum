@@ -155,9 +155,9 @@ const ALL_PROMOTIONS: Promotion[] = [
     titleEn: "Complete general checkup",
     price: "$99",
     blurb:
-      "Cuídate hoy y vive mejor mañana. Nuestro chequeo general completo incluye examen general de sangre, A1C (hemoglobina glicosilada), examen general de orina y consulta médica gratis, con resultados rápidos y atención 100% en español. Valor regular de $250, ahora por solo $99.",
+      "Examen general de sangre, hemoglobina glicosilada (A1C), examen general de orina y consulta médica gratis por $99; el valor regular es de $250. En Mangum Rd los resultados salen rápido y todo es 100% en español.",
     blurbEn:
-      "Take care of yourself today and live better tomorrow. Our complete general checkup includes a complete blood panel, A1C (glycated hemoglobin), a complete urine test and a free medical consultation, with fast results and care 100% in Spanish. Regular value $250, now for only $99.",
+      "General blood test, glycated hemoglobin (A1C), general urine test and a free medical consultation for $99; the regular value is $250. On Mangum Rd results come quickly and everything is 100% in Spanish.",
     includes: [
       "Examen general de sangre",
       "A1C (hemoglobina glicosilada)",
@@ -182,9 +182,9 @@ const ALL_PROMOTIONS: Promotion[] = [
     titleEn: "Complete Women's Check-Up",
     price: "$179",
     blurb:
-      "¿Hace cuánto no revisas tu salud femenina? Chequeo completo de la mujer por $179 (valor regular $300) que incluye ultrasonido pélvico, Papanicolaou, examen de orina y consulta médica gratis. Sin cita previa y con atención en español.",
+      "Chequeo de la mujer sin cita en Mangum Rd: ultrasonido pélvico, Papanicolaou y examen de orina, con consulta médica gratis y en español. Vale $179 y su valor regular es $300.",
     blurbEn:
-      "How long since your last women's health check? Complete women's check-up for $179 (regular value $300) including pelvic ultrasound, Pap smear, urine test and a free medical consultation. Walk-ins welcome, with care in Spanish.",
+      "A walk-in women's checkup on Mangum Rd: pelvic ultrasound, Pap smear and urine test, with a free medical consultation in Spanish. It is $179 and its regular value is $300.",
     includes: [
       "Ultrasonido pélvico",
       "Papanicolaou",
@@ -232,9 +232,9 @@ const ALL_PROMOTIONS: Promotion[] = [
     titleEn: "Complete blood panel + Vitamin B12",
     price: "$99",
     blurb:
-      "Cuida tu salud con nuestra promoción especial: un examen general de sangre completo más una inyección de vitamina B12 para apoyar tu energía y bienestar. Conoce cómo está tu cuerpo y date un impulso, todo por solo $99.",
+      "Por $99 sabes cómo está tu cuerpo y le das un empujón: examen general de sangre completo y una inyección de vitamina B12 que apoya tu energía y bienestar.",
     blurbEn:
-      "Take care of your health with our special promotion: a complete blood panel plus a vitamin B12 shot to support your energy and wellbeing. Find out how your body is doing and give yourself a boost, all for only $99.",
+      "For $99 you find out how your body is doing and give it a boost: a complete general blood test and a vitamin B12 injection that supports your energy and well-being.",
     includes: [
       "Examen general de sangre completo",
       "Inyección de vitamina B12",
@@ -338,9 +338,9 @@ const ALL_PROMOTIONS: Promotion[] = [
     titleEn: "Complete women's checkup",
     price: "$79",
     blurb:
-      "Tu salud es una prioridad. Nuestro chequeo completo de la mujer incluye examen de Papanicolaou, consulta ginecológica y orden de mamografía, con atención cercana y 100% en español. Cuídate hoy por solo $79.",
+      "Papanicolaou, consulta ginecológica y orden de mamografía por $79. Te atendemos con cercanía y 100% en español, porque tu salud va primero.",
     blurbEn:
-      "Your health is a priority. Our complete women's checkup includes a Pap smear, a gynecological consultation and a mammogram referral, with caring service 100% in Spanish. Take care of yourself today for only $79.",
+      "Pap smear, gynecological consultation and a mammogram order for $79. We see you warmly and 100% in Spanish, because your health comes first.",
     includes: [
       "Examen de Papanicolaou",
       "Consulta ginecológica",
@@ -363,9 +363,9 @@ const ALL_PROMOTIONS: Promotion[] = [
     titleEn: "Complete men's exam",
     price: "$89",
     blurb:
-      "Tómate un momento para tu salud. Nuestro examen completo para hombres incluye examen de orina, examen de próstata para prevención de cáncer y examen de testosterona, más una consulta médica gratis, con atención 100% en español. Por solo $89.",
+      "Dedícale un rato a tu salud: examen de orina, examen de próstata para prevenir el cáncer y examen de testosterona, más consulta médica gratis, por $89 y 100% en español.",
     blurbEn:
-      "Take a moment for your health. Our complete men's exam includes a urine test, a prostate exam for cancer prevention and a testosterone test, plus a free medical consultation, with care 100% in Spanish. For only $89.",
+      "Set aside some time for your health: urine test, prostate exam for cancer prevention and testosterone test, plus a free medical consultation, for $89 and 100% in Spanish.",
     includes: [
       "Examen de orina",
       "Examen de próstata (prevención de cáncer)",
