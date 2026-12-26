@@ -13,18 +13,18 @@ Español antes que inglés y, a igualdad, más impresiones primero. Las indexada
 2 no indexadas pedidas hace menos de 14 días quedan fuera hasta que se cumpla el plazo (la primera vuelve el 2027-01-07).
 <!-- /tandas:auto -->
 
-## Tanda 97 — cambios del 2026-12-24 (títulos y metas propios, FAQ de portada y textos por orden de Randy)  📨 ENVIADA 26/12/2026
+## Tanda 97 — cambios del 2026-12-24 (títulos y metas propios, FAQ de portada y textos por orden de Randy)  📨 ENVIADA 26/12/2026  ✅ PEDIDA 26/12/2026
 
-- [ ] https://www.clinicahispanamangum.com/en/blog/medicos-autorizados-uscis-houston-civil-surgeon  — cambiada 2026-12-24
-- [ ] https://www.clinicahispanamangum.com/services/drenaje-abscesos  — cambiada 2026-12-24
-- [ ] https://www.clinicahispanamangum.com/blog/vitamina-b12-beneficios-inyecciones-houston  — cambiada 2026-12-24
-- [ ] https://www.clinicahispanamangum.com/services/ultrasonido  — cambiada 2026-12-24
-- [ ] https://www.clinicahispanamangum.com/en/services/electrocardiograma  — cambiada 2026-12-24
-- [ ] https://www.clinicahispanamangum.com/services/extraccion-implantes  — cambiada 2026-12-24
-- [ ] https://www.clinicahispanamangum.com/walk-in  — cambiada 2026-12-25
-- [ ] https://www.clinicahispanamangum.com/en/walk-in  — cambiada 2026-12-25
-- [ ] https://www.clinicahispanamangum.com/services  — cambiada 2026-12-25
-- [ ] https://www.clinicahispanamangum.com/en/services  — cambiada 2026-12-25
+- [x] https://www.clinicahispanamangum.com/en/blog/medicos-autorizados-uscis-houston-civil-surgeon  — cambiada 2026-12-24
+- [x] https://www.clinicahispanamangum.com/services/drenaje-abscesos  — cambiada 2026-12-24
+- [x] https://www.clinicahispanamangum.com/blog/vitamina-b12-beneficios-inyecciones-houston  — cambiada 2026-12-24
+- [x] https://www.clinicahispanamangum.com/services/ultrasonido  — cambiada 2026-12-24
+- [x] https://www.clinicahispanamangum.com/en/services/electrocardiograma  — cambiada 2026-12-24
+- [x] https://www.clinicahispanamangum.com/services/extraccion-implantes  — cambiada 2026-12-24
+- [x] https://www.clinicahispanamangum.com/walk-in  — cambiada 2026-12-25
+- [x] https://www.clinicahispanamangum.com/en/walk-in  — cambiada 2026-12-25
+- [x] https://www.clinicahispanamangum.com/services  — cambiada 2026-12-25
+- [x] https://www.clinicahispanamangum.com/en/services  — cambiada 2026-12-25
 
 ## Tanda 100 — cambios del 2026-12-25 (texto propio por clínica (tarjetas, walk-in, plantilla) y metas)
 
