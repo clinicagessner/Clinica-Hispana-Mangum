@@ -13,18 +13,18 @@ Español antes que inglés y, a igualdad, más impresiones primero. Las indexada
 2 no indexadas pedidas hace menos de 14 días quedan fuera hasta que se cumpla el plazo (la primera vuelve el 2027-01-07).
 <!-- /tandas:auto -->
 
-## Tanda 100 — cambios del 2026-12-25 (texto propio por clínica (tarjetas, walk-in, plantilla) y metas)  📨 ENVIADA 27/12/2026
+## Tanda 100 — cambios del 2026-12-25 (texto propio por clínica (tarjetas, walk-in, plantilla) y metas)  📨 ENVIADA 27/12/2026  ✅ PEDIDA 27/12/2026
 
-- [ ] https://www.clinicahispanamangum.com/services/sueros-vitaminados  — cambiada 2026-12-25
-- [ ] https://www.clinicahispanamangum.com/services/examen-fisico-escolar  — cambiada 2026-12-25 · rastreada 2026-12-05 · indexada · pedida 2026-10-05 · 310 impr.
-- [ ] https://www.clinicahispanamangum.com/services/examen-heces  — cambiada 2026-12-25 · rastreada 2026-12-16 · indexada · 146 impr.
-- [ ] https://www.clinicahispanamangum.com/services/salud-hombre  — cambiada 2026-12-25 · rastreada 2026-12-03 · indexada · pedida 2026-11-03 · 91 impr.
-- [ ] https://www.clinicahispanamangum.com/services/examen-dot  — cambiada 2026-12-25 · rastreada 2026-12-02 · indexada · pedida 2026-12-11 · 80 impr.
-- [ ] https://www.clinicahispanamangum.com/services/infecciones-urinarias  — cambiada 2026-12-25 · rastreada 2026-12-20 · indexada · pedida 2026-10-05 · 68 impr.
-- [ ] https://www.clinicahispanamangum.com/services/prueba-strep  — cambiada 2026-12-25 · rastreada 2026-12-05 · indexada · 65 impr.
-- [ ] https://www.clinicahispanamangum.com/services/tiroides  — cambiada 2026-12-25 · rastreada 2026-11-18 · indexada · pedida 2026-11-28 · 59 impr.
-- [ ] https://www.clinicahispanamangum.com/services/enfermedades-respiratorias  — cambiada 2026-12-25 · rastreada 2026-12-03 · indexada · pedida 2026-10-05 · 52 impr.
-- [ ] https://www.clinicahispanamangum.com/services/prueba-tuberculosis  — cambiada 2026-12-25 · rastreada 2026-12-05 · indexada · pedida 2026-10-11 · 41 impr.
+- [x] https://www.clinicahispanamangum.com/services/sueros-vitaminados  — cambiada 2026-12-25
+- [x] https://www.clinicahispanamangum.com/services/examen-fisico-escolar  — cambiada 2026-12-25 · rastreada 2026-12-05 · indexada · pedida 2026-10-05 · 310 impr.
+- [x] https://www.clinicahispanamangum.com/services/examen-heces  — cambiada 2026-12-25 · rastreada 2026-12-16 · indexada · 146 impr.
+- [x] https://www.clinicahispanamangum.com/services/salud-hombre  — cambiada 2026-12-25 · rastreada 2026-12-03 · indexada · pedida 2026-11-03 · 91 impr.
+- [x] https://www.clinicahispanamangum.com/services/examen-dot  — cambiada 2026-12-25 · rastreada 2026-12-02 · indexada · pedida 2026-12-11 · 80 impr.
+- [x] https://www.clinicahispanamangum.com/services/infecciones-urinarias  — cambiada 2026-12-25 · rastreada 2026-12-20 · indexada · pedida 2026-10-05 · 68 impr.
+- [x] https://www.clinicahispanamangum.com/services/prueba-strep  — cambiada 2026-12-25 · rastreada 2026-12-05 · indexada · 65 impr.
+- [x] https://www.clinicahispanamangum.com/services/tiroides  — cambiada 2026-12-25 · rastreada 2026-11-18 · indexada · pedida 2026-11-28 · 59 impr.
+- [x] https://www.clinicahispanamangum.com/services/enfermedades-respiratorias  — cambiada 2026-12-25 · rastreada 2026-12-03 · indexada · pedida 2026-10-05 · 52 impr.
+- [x] https://www.clinicahispanamangum.com/services/prueba-tuberculosis  — cambiada 2026-12-25 · rastreada 2026-12-05 · indexada · pedida 2026-10-11 · 41 impr.
 
 ## Tanda 101
 
