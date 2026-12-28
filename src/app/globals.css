@@ -4,6 +4,26 @@
 
 @custom-variant dark (&:is(.dark *));
 
+/* Letra provisional mientras cargan Montserrat y Roboto Condensed (src/fonts). Arial con las
+   medidas que ponía next/font/google, para que el texto no salte al llegar la fuente. */
+@font-face {
+  font-family: "Montserrat Fallback";
+  src: local("Arial");
+  ascent-override: 85.79%;
+  descent-override: 22.25%;
+  line-gap-override: 0%;
+  size-adjust: 112.83%;
+}
+
+@font-face {
+  font-family: "Roboto Condensed Fallback";
+  src: local("Arial");
+  ascent-override: 104.44%;
+  descent-override: 27.48%;
+  line-gap-override: 0%;
+  size-adjust: 88.83%;
+}
+
 /* ────────────────────────────────────────────────────────────
    Paleta de marca Clínica Hispana Mangum (derivada del logo)
    Verde · Mint · Rojo · Dorado · Slate
