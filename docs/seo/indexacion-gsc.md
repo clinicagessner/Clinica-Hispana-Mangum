@@ -12,18 +12,18 @@ Propiedad: `https://www.clinicahispanamangum.com/`, cuenta **clinicahispanamangu
 Español antes que inglés y, a igualdad, más impresiones primero. Las indexadas sin cambios no entran; las tandas fijas (`📨 ENVIADA`, "cambios del …") van primero tal cual y las `✅ PEDIDA` pasan al historial.
 <!-- /tandas:auto -->
 
-## Tanda 101  📨 ENVIADA 28/12/2026
+## Tanda 101  📨 ENVIADA 28/12/2026  ✅ PEDIDA 28/12/2026
 
-- [ ] https://www.clinicahispanamangum.com/services/enfermedades-transmision-sexual  — cambiada 2026-12-25 · rastreada 2026-12-05 · indexada · pedida 2026-10-06 · 42 impr.
-- [ ] https://www.clinicahispanamangum.com/services/curacion-heridas  — cambiada 2026-12-25 · rastreada 2026-12-02 · indexada · pedida 2026-10-11 · 38 impr.
-- [ ] https://www.clinicahispanamangum.com/services/prueba-embarazo  — cambiada 2026-12-25 · rastreada 2026-12-03 · indexada · pedida 2026-10-25 · 32 impr.
-- [ ] https://www.clinicahispanamangum.com/services/unas-encarnadas  — cambiada 2026-12-25 · rastreada 2026-12-05 · indexada · pedida 2026-11-15 · 19 impr.
-- [ ] https://www.clinicahispanamangum.com/services/condiciones-cronicas  — cambiada 2026-12-25 · rastreada 2026-12-05 · indexada · pedida 2026-10-05 · 15 impr.
-- [ ] https://www.clinicahispanamangum.com/services/suturas-heridas  — cambiada 2026-12-25 · rastreada 2026-08-27 · indexada · pedida 2026-10-06 · 12 impr.
-- [ ] https://www.clinicahispanamangum.com/blog  — cambiada 2026-12-24 · rastreada 2026-12-22 · indexada · 9 impr.
-- [ ] https://www.clinicahispanamangum.com/services/examen-alcohol-drogas  — cambiada 2026-12-25 · rastreada 2026-08-27 · indexada · pedida 2026-10-11 · 6 impr.
-- [ ] https://www.clinicahispanamangum.com/services/cirugias-menores  — cambiada 2026-12-25 · rastreada 2026-12-10 · indexada · pedida 2026-10-11 · 4 impr.
-- [ ] https://www.clinicahispanamangum.com/services/examenes-inmigracion  — cambiada 2026-12-25 · rastreada 2026-07-09 · rastreada sin indexar · pedida 2026-11-28 · 4 impr.
+- [x] https://www.clinicahispanamangum.com/services/enfermedades-transmision-sexual  — cambiada 2026-12-25 · rastreada 2026-12-05 · indexada · pedida 2026-10-06 · 42 impr.
+- [x] https://www.clinicahispanamangum.com/services/curacion-heridas  — cambiada 2026-12-25 · rastreada 2026-12-02 · indexada · pedida 2026-10-11 · 38 impr.
+- [x] https://www.clinicahispanamangum.com/services/prueba-embarazo  — cambiada 2026-12-25 · rastreada 2026-12-03 · indexada · pedida 2026-10-25 · 32 impr.
+- [x] https://www.clinicahispanamangum.com/services/unas-encarnadas  — cambiada 2026-12-25 · rastreada 2026-12-05 · indexada · pedida 2026-11-15 · 19 impr.
+- [x] https://www.clinicahispanamangum.com/services/condiciones-cronicas  — cambiada 2026-12-25 · rastreada 2026-12-05 · indexada · pedida 2026-10-05 · 15 impr.
+- [x] https://www.clinicahispanamangum.com/services/suturas-heridas  — cambiada 2026-12-25 · rastreada 2026-08-27 · indexada · pedida 2026-10-06 · 12 impr.
+- [x] https://www.clinicahispanamangum.com/blog  — cambiada 2026-12-24 · rastreada 2026-12-22 · indexada · 9 impr.
+- [x] https://www.clinicahispanamangum.com/services/examen-alcohol-drogas  — cambiada 2026-12-25 · rastreada 2026-08-27 · indexada · pedida 2026-10-11 · 6 impr.
+- [x] https://www.clinicahispanamangum.com/services/cirugias-menores  — cambiada 2026-12-25 · rastreada 2026-12-10 · indexada · pedida 2026-10-11 · 4 impr.
+- [x] https://www.clinicahispanamangum.com/services/examenes-inmigracion  — cambiada 2026-12-25 · rastreada 2026-07-09 · rastreada sin indexar · pedida 2026-11-28 · 4 impr.
 
 ## Tanda 102
 
