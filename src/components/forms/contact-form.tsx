@@ -55,14 +55,19 @@ export function ContactForm({
     setStatus("idle");
     const eventId = crypto.randomUUID();
 
-    // Pixel cliente (dedup con CAPI server vía eventID)
-    const w = window as FbqWindow;
-    if (typeof w.fbq === "function") {
-      w.fbq("track", "Lead", { content_name: "Contact Form" }, { eventID: eventId });
-    }
-
     const result = await sendContactEmail(values, eventId);
     if (result.ok) {
+      // Pixel cliente: solo tras un envío correcto (dedup con CAPI server vía
+      // eventID). Si fbq falla o no existe, se sigue mostrando el éxito.
+      try {
+        const w = window as FbqWindow;
+        if (typeof w.fbq === "function") {
+          w.fbq("track", "Lead", { content_name: "Contact Form" }, { eventID: eventId });
+        }
+      } catch {
+        // El seguimiento no debe romper el flujo del usuario.
+      }
+
       trackEvent("formulario", { form_name: "contacto" });
       setStatus("success");
       reset();
