@@ -13,18 +13,27 @@ Español antes que inglés y, a igualdad, más impresiones primero. Las indexada
 1 no indexadas pedidas hace menos de 14 días quedan fuera hasta que se cumpla el plazo (la primera vuelve el 2027-01-11).
 <!-- /tandas:auto -->
 
-## Tanda 102  📨 ENVIADA 30/12/2026
+## Tanda 106 — cambios del 2026-12-31 (devueltas por error de GSC el 30/12)
 
-- [ ] https://www.clinicahispanamangum.com/services/farmacia  — cambiada 2026-12-25 · rastreada 2026-07-02 · rastreada sin indexar · pedida 2026-11-15 · 4 impr.
-- [ ] https://www.clinicahispanamangum.com/services/anticonceptivos  — cambiada 2026-12-25 · desconocida · pedida 2026-10-25 · 0 impr.
-- [ ] https://www.clinicahispanamangum.com/services/vacunas  — cambiada 2026-12-25 · descubierta sin indexar · pedida 2026-09-25 · 0 impr.
-- [ ] https://www.clinicahispanamangum.com/en/services/condiciones-cronicas  — cambiada 2026-12-25 · rastreada 2026-12-19 · indexada · 47 impr.
-- [ ] https://www.clinicahispanamangum.com/en/services/examenes-inmigracion  — cambiada 2026-12-25 · rastreada 2026-07-02 · rastreada sin indexar · pedida 2026-11-28 · 15 impr.
-- [ ] https://www.clinicahispanamangum.com/en/services/examen-fisico-escolar  — cambiada 2026-12-25 · rastreada 2026-12-19 · indexada · 13 impr.
-- [ ] https://www.clinicahispanamangum.com/en/services/ultrasonido  — cambiada 2026-12-25 · rastreada 2026-11-25 · indexada · pedida 2026-11-14 · 11 impr.
-- [ ] https://www.clinicahispanamangum.com/en/services/farmacia  — cambiada 2026-12-25 · rastreada 2026-07-10 · rastreada sin indexar · pedida 2026-11-15 · 7 impr.
-- [ ] https://www.clinicahispanamangum.com/en/services/prueba-tuberculosis  — cambiada 2026-12-25 · rastreada 2026-10-29 · indexada · 6 impr.
-- [ ] https://www.clinicahispanamangum.com/en/services/examen-dot  — cambiada 2026-12-25 · rastreada 2026-10-30 · indexada · pedida 2026-12-11 · 5 impr.
+- [ ] https://www.clinicahispanamangum.com/en/services/farmacia  — cambiada 2026-12-31
+- [ ] https://www.clinicahispanamangum.com/en/services/prueba-tuberculosis  — cambiada 2026-12-31
+- [ ] https://www.clinicahispanamangum.com/en/services/ultrasonido  — cambiada 2026-12-31
+- [ ] https://www.clinicahispanamangum.com/services/anticonceptivos  — cambiada 2026-12-31
+- [ ] https://www.clinicahispanamangum.com/services/farmacia  — cambiada 2026-12-31
+- [ ] https://www.clinicahispanamangum.com/services/vacunas  — cambiada 2026-12-31
+
+## Tanda 102  📨 ENVIADA 30/12/2026  ✅ PEDIDA 30/12/2026
+
+- [x] https://www.clinicahispanamangum.com/services/farmacia  — cambiada 2026-12-25 · rastreada 2026-07-02 · rastreada sin indexar · pedida 2026-11-15 · 4 impr.
+- [x] https://www.clinicahispanamangum.com/services/anticonceptivos  — cambiada 2026-12-25 · desconocida · pedida 2026-10-25 · 0 impr.
+- [x] https://www.clinicahispanamangum.com/services/vacunas  — cambiada 2026-12-25 · descubierta sin indexar · pedida 2026-09-25 · 0 impr.
+- [x] https://www.clinicahispanamangum.com/en/services/condiciones-cronicas  — cambiada 2026-12-25 · rastreada 2026-12-19 · indexada · 47 impr.
+- [x] https://www.clinicahispanamangum.com/en/services/examenes-inmigracion  — cambiada 2026-12-25 · rastreada 2026-07-02 · rastreada sin indexar · pedida 2026-11-28 · 15 impr.
+- [x] https://www.clinicahispanamangum.com/en/services/examen-fisico-escolar  — cambiada 2026-12-25 · rastreada 2026-12-19 · indexada · 13 impr.
+- [x] https://www.clinicahispanamangum.com/en/services/ultrasonido  — cambiada 2026-12-25 · rastreada 2026-11-25 · indexada · pedida 2026-11-14 · 11 impr.
+- [x] https://www.clinicahispanamangum.com/en/services/farmacia  — cambiada 2026-12-25 · rastreada 2026-07-10 · rastreada sin indexar · pedida 2026-11-15 · 7 impr.
+- [x] https://www.clinicahispanamangum.com/en/services/prueba-tuberculosis  — cambiada 2026-12-25 · rastreada 2026-10-29 · indexada · 6 impr.
+- [x] https://www.clinicahispanamangum.com/en/services/examen-dot  — cambiada 2026-12-25 · rastreada 2026-10-30 · indexada · pedida 2026-12-11 · 5 impr.
 
 ## Tanda 103
 
