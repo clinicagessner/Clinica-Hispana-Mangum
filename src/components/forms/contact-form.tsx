@@ -55,7 +55,16 @@ export function ContactForm({
     setStatus("idle");
     const eventId = crypto.randomUUID();
 
-    const result = await sendContactEmail(values, eventId);
+    let result;
+    try {
+      result = await sendContactEmail(values, eventId);
+    } catch {
+      // Corte de red o fallo de la llamada: se muestra el error en vez de dejar
+      // el formulario sin respuesta. Los datos escritos se conservan.
+      setStatus("error");
+      return;
+    }
+
     if (result.ok) {
       // Pixel cliente: solo tras un envío correcto (dedup con CAPI server vía
       // eventID). Si fbq falla o no existe, se sigue mostrando el éxito.
