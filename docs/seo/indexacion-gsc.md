@@ -15,6 +15,8 @@ Español antes que inglés y, a igualdad, más impresiones primero. Las indexada
 
 ## Tanda 106 — cambios del 2026-12-31 (devueltas por error de GSC el 30/12)  📨 ENVIADA 31/12/2026
 
+- [ ] https://www.clinicahispanamangum.com/blog/torcedura-tobillo-esguince-o-fractura-revisar-mangum  — post nuevo 2026-12-31 (blog semanal)
+- [ ] https://www.clinicahispanamangum.com/en/blog/torcedura-tobillo-esguince-o-fractura-revisar-mangum  — post nuevo 2026-12-31 (blog semanal)
 - [ ] https://www.clinicahispanamangum.com/en/services/farmacia  — cambiada 2026-12-31
 - [ ] https://www.clinicahispanamangum.com/en/services/prueba-tuberculosis  — cambiada 2026-12-31
 - [ ] https://www.clinicahispanamangum.com/en/services/ultrasonido  — cambiada 2026-12-31
@@ -23,8 +25,10 @@ Español antes que inglés y, a igualdad, más impresiones primero. Las indexada
 - [ ] https://www.clinicahispanamangum.com/services/vacunas  — cambiada 2026-12-31
 - [ ] https://www.clinicahispanamangum.com/en/services/extraccion-implantes  — cambiada 2026-12-25 · rastreada 2026-11-19 · rastreada sin indexar · 4 impr.
 - [ ] https://www.clinicahispanamangum.com/en/services/prueba-embarazo  — cambiada 2026-12-25 · rastreada 2026-08-27 · indexada · pedida 2026-10-25 · 4 impr.
-- [ ] https://www.clinicahispanamangum.com/en/services/enfermedades-transmision-sexual  — cambiada 2026-12-25 · rastreada 2026-11-25 · indexada · pedida 2026-11-14 · 3 impr.
-- [ ] https://www.clinicahispanamangum.com/en/services/examenes-sangre  — cambiada 2026-12-25 · rastreada 2026-11-21 · indexada · pedida 2026-12-03 · 3 impr.
+## Tanda 110 — cambios del 2026-12-31 (devueltas de la tanda enviada el 31/12 para dejar sitio al post nuevo)
+
+- [ ] https://www.clinicahispanamangum.com/en/services/enfermedades-transmision-sexual  — cambiada 2026-12-31
+- [ ] https://www.clinicahispanamangum.com/en/services/examenes-sangre  — cambiada 2026-12-31
 
 ## Tanda 107
 
