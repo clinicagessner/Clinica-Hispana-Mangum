@@ -13,18 +13,25 @@ Español antes que inglés y, a igualdad, más impresiones primero. Las indexada
 9 no indexadas pedidas hace menos de 14 días quedan fuera hasta que se cumpla el plazo (la primera vuelve el 2027-01-11).
 <!-- /tandas:auto -->
 
-## Tanda 110 — cambios del 2026-12-31 (devueltas de la tanda enviada el 31/12 para dejar sitio al post nuevo)  📨 ENVIADA 01/01/2027
+## Tanda 114 — cambios del 2027-01-02 (devueltas por error de GSC el 01/01)
 
-- [ ] https://www.clinicahispanamangum.com/en/services/enfermedades-transmision-sexual  — cambiada 2026-12-31
-- [ ] https://www.clinicahispanamangum.com/en/services/examenes-sangre  — cambiada 2026-12-31
-- [ ] https://www.clinicahispanamangum.com/  — cambiada 2026-12-31
-- [ ] https://www.clinicahispanamangum.com/en  — cambiada 2026-12-31
-- [ ] https://www.clinicahispanamangum.com/en/services/infecciones-urinarias  — cambiada 2026-12-25 · rastreada 2026-12-06 · indexada · 3 impr.
-- [ ] https://www.clinicahispanamangum.com/en/services/anticonceptivos  — cambiada 2026-12-25 · descubierta sin indexar · pedida 2026-10-26 · 2 impr.
-- [ ] https://www.clinicahispanamangum.com/en/services/cirugias-menores  — cambiada 2026-12-25 · rastreada 2026-11-14 · indexada · 2 impr.
-- [ ] https://www.clinicahispanamangum.com/en/services/examen-alcohol-drogas  — cambiada 2026-12-25 · rastreada 2026-12-07 · indexada · 2 impr.
-- [ ] https://www.clinicahispanamangum.com/en/services/unas-encarnadas  — cambiada 2026-12-25 · rastreada 2026-08-27 · indexada · pedida 2026-11-15 · 2 impr.
-- [ ] https://www.clinicahispanamangum.com/en/services/curacion-heridas  — cambiada 2026-12-25 · rastreada 2026-10-25 · indexada · pedida 2026-09-25 · 1 impr.
+- [ ] https://www.clinicahispanamangum.com/en/services/examen-alcohol-drogas  — cambiada 2027-01-02
+- [ ] https://www.clinicahispanamangum.com/en/services/examenes-sangre  — cambiada 2027-01-02
+- [ ] https://www.clinicahispanamangum.com/en/services/infecciones-urinarias  — cambiada 2027-01-02
+- [ ] https://www.clinicahispanamangum.com/en/services/unas-encarnadas  — cambiada 2027-01-02
+
+## Tanda 110 — cambios del 2026-12-31 (devueltas de la tanda enviada el 31/12 para dejar sitio al post nuevo)  📨 ENVIADA 01/01/2027  ✅ PEDIDA 01/01/2027
+
+- [x] https://www.clinicahispanamangum.com/en/services/enfermedades-transmision-sexual  — cambiada 2026-12-31
+- [x] https://www.clinicahispanamangum.com/en/services/examenes-sangre  — cambiada 2026-12-31
+- [x] https://www.clinicahispanamangum.com/  — cambiada 2026-12-31
+- [x] https://www.clinicahispanamangum.com/en  — cambiada 2026-12-31
+- [x] https://www.clinicahispanamangum.com/en/services/infecciones-urinarias  — cambiada 2026-12-25 · rastreada 2026-12-06 · indexada · 3 impr.
+- [x] https://www.clinicahispanamangum.com/en/services/anticonceptivos  — cambiada 2026-12-25 · descubierta sin indexar · pedida 2026-10-26 · 2 impr.
+- [x] https://www.clinicahispanamangum.com/en/services/cirugias-menores  — cambiada 2026-12-25 · rastreada 2026-11-14 · indexada · 2 impr.
+- [x] https://www.clinicahispanamangum.com/en/services/examen-alcohol-drogas  — cambiada 2026-12-25 · rastreada 2026-12-07 · indexada · 2 impr.
+- [x] https://www.clinicahispanamangum.com/en/services/unas-encarnadas  — cambiada 2026-12-25 · rastreada 2026-08-27 · indexada · pedida 2026-11-15 · 2 impr.
+- [x] https://www.clinicahispanamangum.com/en/services/curacion-heridas  — cambiada 2026-12-25 · rastreada 2026-10-25 · indexada · pedida 2026-09-25 · 1 impr.
 
 ## Tanda 112
 
