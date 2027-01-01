@@ -30,6 +30,11 @@ Español antes que inglés y, a igualdad, más impresiones primero. Las indexada
 - [ ] https://www.clinicahispanamangum.com/en/services/enfermedades-transmision-sexual  — cambiada 2026-12-31
 - [ ] https://www.clinicahispanamangum.com/en/services/examenes-sangre  — cambiada 2026-12-31
 
+## Tanda 111 — cambios del 2026-12-31 (descripción de portada: I-693 en pausa)
+
+- [ ] https://www.clinicahispanamangum.com/  — cambiada 2026-12-31
+- [ ] https://www.clinicahispanamangum.com/en  — cambiada 2026-12-31
+
 ## Tanda 107
 
 - [ ] https://www.clinicahispanamangum.com/en/services/infecciones-urinarias  — cambiada 2026-12-25 · rastreada 2026-12-06 · indexada · 3 impr.
